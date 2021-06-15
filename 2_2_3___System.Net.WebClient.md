@@ -1,18 +1,17 @@
 # ```System.Net.WebClient```
 
-## Client overview
+## Overview
 
-* ```System.Net.WebClient```
-  * .NET framework API class
-  * for X.509 certificate validation to work, its Common Name field must contain one of the following:
-    * a locally DNS-resolvable hostname/FQDN
-      * solved, by modifying the ```hosts``` file (requires local administrative privileges)
-    * the IP address of the listening network interface (that is being accessed; requires local administrative privileges)
-      * NOTE: no real advantage is gained, since the client still must be executed with elevated privileges (i.e. only avoids writing to ```hosts``` file)
-  * works good/reliable
-    * uploading larger files consistently fails, after a certain length (between 10 MB and 100 MB file sizes), as observed during testing
-      * workaround - compress target file with PowerShell ZIP and split it into chunks; change to ```Content-Type: application/zip```; upload each chunk separately
-  * very fast (compared to ```Invoke-RestMethod``` and ```Invoke-WebRequest```)
+* .NET framework API class
+* for X.509 certificate validation to work, its Common Name field must contain one of the following:
+  * a locally DNS-resolvable hostname/FQDN
+    * solved, by modifying the ```hosts``` file (requires local administrative privileges)
+  * the IP address of the listening network interface (that is being accessed; requires local administrative privileges)
+    * NOTE: no real advantage is gained, since the client still must be executed with elevated privileges (i.e. only avoids writing to ```hosts``` file)
+* works good/reliable
+  * uploading larger files consistently fails, after a certain length (between 10 MB and 100 MB file sizes), as observed during testing
+    * workaround - compress target file with PowerShell ZIP and split it into chunks; change to ```Content-Type: application/zip```; upload each chunk separately
+* very fast (compared to ```Invoke-RestMethod``` and ```Invoke-WebRequest```)
 
 ## HTTPS; authentication - check certificate
 
