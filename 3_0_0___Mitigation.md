@@ -10,8 +10,8 @@ NOTE: the mentioned risks are not related to this tool exclusively, but to file 
 * system-level
   * restrict access to all OS binaries, according to the [principle of least privilege](https://en.wikipedia.org/wiki/Principle_of_least_privilege)
     * at a minimum, ensure access to the following binaries is restricted
-      * Windows - [LOLBAS](https://lolbas-project.github.io/)
       * Linux - [GTFOBins](https://gtfobins.github.io/)
+      * Windows - [LOLBAS](https://lolbas-project.github.io/)
     * NOTE: if/where required, allow usage of any binaries that are required for performing business-related activities
   * restrict access to available functionality for any used management tools/utilities (e.g. PowerShell, using JEA), according to the [principle of least privilege](https://en.wikipedia.org/wiki/Principle_of_least_privilege)
   * prevent installation of unallowed software (e.g. third party tools/utilities, (unauthorized) browser plugins)
