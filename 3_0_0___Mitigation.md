@@ -1,4 +1,4 @@
-# Mitigations
+# Mitigation
 
 Although the purpose of this tool is to transfer files, this section is included to provide measures for mitigating the security risks, related to the tool's usage/implications (from an offensive/attacking perspective).
 
