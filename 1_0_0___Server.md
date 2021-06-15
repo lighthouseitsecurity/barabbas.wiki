@@ -66,5 +66,5 @@ barabbas -da -de -p <PORT>
 
 
 Concrete examples of various client configurations, along with additional screenshots, can be found on the wiki:
-* [Windows clients](https://github.com/lighthouseitsecurity/barabbas/wiki/2_2_0___Windows)
-* [Linux clients](https://github.com/lighthouseitsecurity/barabbas/wiki/2_1_0___Linux)
+* [Linux CLI clients](https://github.com/lighthouseitsecurity/barabbas/wiki/2_1_0___Linux)
+* [Windows CLI clients](https://github.com/lighthouseitsecurity/barabbas/wiki/2_2_0___Windows)
