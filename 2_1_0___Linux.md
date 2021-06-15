@@ -27,3 +27,7 @@ NOTES:
   * one for the most secure client configuration, for scenarios with local administrative privileges available
   * one for the most secure client configuration, for scenarios with no local administrative privileges available
   * since less secure configurations are derived from more secure configurations, those screenshots should suffice (i.e. provide a picture)
+
+Further details are documented separately, for each client:
+* [```wget```](https://github.com/lighthouseitsecurity/barabbas/wiki/2_1_1___wget)
+* [```curl```](https://github.com/lighthouseitsecurity/barabbas/wiki/2_1_2___curl)
