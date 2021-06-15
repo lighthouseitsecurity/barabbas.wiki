@@ -1,5 +1,18 @@
 # ```wget```
 
+## Client overview
+
+* ```wget```
+  * encountered very often, across various distributions, by default
+  * at the time of writing, ```wget``` does not support POST-ing data using ```multipart/form-data```
+    * solved, by manually constructing the POST request body and adding required HTTP request headers
+  * for X.509 certificate validation to work, its Common Name field must contain a locally DNS-resolvable hostname/FQDN
+    * solved, by modifying the ```hosts``` file (requires local administrative privileges)
+  * works good/reliable
+    * specifying credentials via readily available arguments resulted with occasional errors, as observed during testing
+      * workaround - manually add HTTP ```Authorization``` request header
+  * fast
+
 ## HTTPS; authentication - check certificate
 
 1. [SERVER] - setup web server
