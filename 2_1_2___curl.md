@@ -1,5 +1,18 @@
 # ```curl```
 
+## Client overview
+
+* ```curl```
+  * encountered not that often, across various distributions, by default
+    * popular/widely-used tool - often additionally installed
+  * for X.509 certificate validation to work, its Common Name field must contain one of the following:
+    * a locally DNS-resolvable hostname/FQDN
+      * solved, by modifying the ```hosts``` file (requires local administrative privileges)
+    * the IP address of the listening network interface (that is being accessed)
+      * does not require local administrative privileges
+  * works good/reliable
+  * decent speed (slower, compared to ```wget```)
+
 ## HTTPS; authentication - check certificate - CN contains hostname
 
 1. [SERVER] - setup web server
