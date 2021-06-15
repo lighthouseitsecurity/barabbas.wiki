@@ -5,7 +5,7 @@ Although the purpose of this tool is to transfer files, this section is included
 NOTE: the mentioned risks are not related to this tool exclusively, but to file transfer/data exfiltration techniques via HTTP, in general
 
 
-## Recommended countermeasures
+## Recommendations
 
 * system-level
   * restrict access to all OS binaries, according to the [principle of least privilege](https://en.wikipedia.org/wiki/Principle_of_least_privilege)
