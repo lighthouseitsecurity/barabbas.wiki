@@ -1,5 +1,24 @@
 # ```Invoke-RestMethod```
 
+## Client overview
+
+* ```Invoke-RestMethod```
+  * PowerShell cmdlet
+    * introduced in v3.0
+  * works with CLM (Constrained Language Mode), in specific client configurations (HTTP/cleartext, in a simplified form; documented here)
+    * possible, when only [allowed types](https://docs.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_language_modes) are used
+  * for X.509 certificate validation to work, its Common Name field must contain one of the following:
+    * a locally DNS-resolvable hostname/FQDN
+      * solved, by modifying the ```hosts``` file (requires local administrative privileges)
+    * the IP address of the listening network interface (that is being accessed; requires local administrative privileges)
+      * NOTE: no real advantage is gained, since the client still must be executed with elevated privileges (i.e. only avoids writing to ```hosts``` file)
+  * works good/reliable
+    * uploading larger files consistently fails, after a certain length (between 10 MB and 100 MB file sizes), as observed during testing
+      * workaround - compress target file with PowerShell ZIP and split it into chunks; change to ```Content-Type: application/zip```; upload each chunk separately
+    * using ```Credentials``` parameter results with errors, when uploading larger files, as observed during testing
+      * workaround - manually add HTTP ```Authorization``` request header
+  * slow (compared to ```System.Net.WebClient```)
+
 ## HTTPS; authentication - check certificate
 
 1. [SERVER] - setup web server
