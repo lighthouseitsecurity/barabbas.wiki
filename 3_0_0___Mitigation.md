@@ -4,7 +4,6 @@ Although the purpose of this tool is to transfer files, this section is included
 
 NOTE: the mentioned risks are not related to this tool exclusively, but to file transfer/data exfiltration techniques via HTTP, in general
 
-
 ## Recommendations
 
 * system-level
