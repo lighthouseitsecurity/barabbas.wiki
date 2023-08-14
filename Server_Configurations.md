@@ -1,3 +1,5 @@
+# Server Configurations
+
 The following configurations represent typical/commonly used server configurations.
 
 In addition, to any of them, it is possible to further specify:
@@ -26,7 +28,9 @@ barabbas
 ```
 
 <p align="center">
-  <img src="https://github.com/lighthouseitsecurity/barabbas/wiki/images/server/configs/barabbas_-_server_-_https_authn_-_1-1.png">
+  <kbd>
+    <img src="https://github.com/lighthouseitsecurity/barabbas/wiki/images/server/configs/barabbas_-_server_-_https_authn_-_1-1.png">
+  </kbd>
 </p>
 
 ## HTTPS; no authentication
@@ -37,7 +41,9 @@ barabbas -da
 ```
 
 <p align="center">
-  <img src="https://github.com/lighthouseitsecurity/barabbas/wiki/images/server/configs/barabbas_-_server_-_https_noauthn_-_1-1.jpg">
+  <kbd>
+    <img src="https://github.com/lighthouseitsecurity/barabbas/wiki/images/server/configs/barabbas_-_server_-_https_noauthn_-_1-1.jpg">
+  </kbd>
 </p>
 
 ## HTTP; authentication
@@ -48,7 +54,9 @@ barabbas -de -p <PORT>
 ```
 
 <p align="center">
-  <img src="https://github.com/lighthouseitsecurity/barabbas/wiki/images/server/configs/barabbas_-_server_-_http_authn_-_1-1.jpg">
+  <kbd>
+    <img src="https://github.com/lighthouseitsecurity/barabbas/wiki/images/server/configs/barabbas_-_server_-_http_authn_-_1-1.jpg">
+  </kbd>
 </p>
 
 ## HTTP; no authentication
@@ -59,5 +67,7 @@ barabbas -da -de -p <PORT>
 ```
 
 <p align="center">
-  <img src="https://github.com/lighthouseitsecurity/barabbas/wiki/images/server/configs/barabbas_-_server_-_http_noauthn_-_1-1.jpg">
+  <kbd>
+    <img src="https://github.com/lighthouseitsecurity/barabbas/wiki/images/server/configs/barabbas_-_server_-_http_noauthn_-_1-1.jpg">
+  </kbd>
 </p>
