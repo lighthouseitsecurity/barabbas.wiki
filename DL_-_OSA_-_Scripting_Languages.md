@@ -6,8 +6,8 @@
   * [irb](https://github.com/lighthouseitsecurity/barabbas/wiki/DL_-_OSA_-_Scripting_Languages#irb-http-https) (HTTP; HTTPS)
   * [java + javac](https://github.com/lighthouseitsecurity/barabbas/wiki/DL_-_OSA_-_Scripting_Languages#java--javac-http-https) (HTTP; HTTPS)
   * [jjs](https://github.com/lighthouseitsecurity/barabbas/wiki/DL_-_OSA_-_Scripting_Languages#jjs-http-https) (HTTP; HTTPS)
-  * [Perl](https://github.com/lighthouseitsecurity/barabbas/wiki/DL_-_OSA_-_Scripting_Languages#perl-http-https) (HTTP; HTTPS)
-  * [PHP](https://github.com/lighthouseitsecurity/barabbas/wiki/DL_-_OSA_-_Scripting_Languages#php-http-https) (HTTP; HTTPS)
+  * [perl](https://github.com/lighthouseitsecurity/barabbas/wiki/DL_-_OSA_-_Scripting_Languages#perl-http-https) (HTTP; HTTPS)
+  * [php](https://github.com/lighthouseitsecurity/barabbas/wiki/DL_-_OSA_-_Scripting_Languages#php-http-https) (HTTP; HTTPS)
   * [python](https://github.com/lighthouseitsecurity/barabbas/wiki/DL_-_OSA_-_Scripting_Languages#python-http-https) (HTTP; HTTPS)
   * [ruby](https://github.com/lighthouseitsecurity/barabbas/wiki/DL_-_OSA_-_Scripting_Languages#ruby-http-https) (HTTP; HTTPS)
 
