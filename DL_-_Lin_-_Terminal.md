@@ -181,8 +181,15 @@ export RFILE=testfile_200MB;
 
 **3. [CLIENT] download file**
 
+(`nc`)
+
 ```
 echo -e "GET $ATT_PATH$RFILE HTTP/1.1\r\nHost: $ATT_HOST:$ATT_PORT\r\n\r\n" | nc $ATT_HOST $ATT_PORT | tail -n +8 > $PWD/$RFILE; md5sum $PWD/$RFILE;
+```
+
+(`nc.traditional`)
+
+```
 echo -e "GET $ATT_PATH$RFILE HTTP/1.1\r\nHost: $ATT_HOST:$ATT_PORT\r\n\r\n" | nc.traditional $ATT_HOST $ATT_PORT | tail -n +8 > $PWD/$RFILE; md5sum $PWD/$RFILE;
 ```
 
