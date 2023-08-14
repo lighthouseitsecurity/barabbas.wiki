@@ -14,7 +14,7 @@
 
 [https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/bitsadmin](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/bitsadmin)
 
-TESTED: Windows 10 (22H2); Windows Server 2022 (21H2)
+TESTED ON: Windows 10 (22H2); Windows Server 2022 (21H2)
 
 **NOTES**:
   * uses `BITS_POST` (HTTP request method) for file upload
@@ -103,7 +103,7 @@ certutil.exe -hashfile %CD%\%LFILE% MD5
 
 [https://learn.microsoft.com/en-us/virtualization/community/team-blog/2017/20171219-tar-and-curl-come-to-windows](https://learn.microsoft.com/en-us/virtualization/community/team-blog/2017/20171219-tar-and-curl-come-to-windows)
 
-TESTED: Windows 10 (22H2); Windows Server 2022 (21H2)
+TESTED ON: Windows 10 (22H2); Windows Server 2022 (21H2)
 
 **NOTES**:
   * supports file upload via HTTP request methods:
