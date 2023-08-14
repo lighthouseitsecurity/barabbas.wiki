@@ -1,3 +1,5 @@
+# Mitigation
+
 Although the purpose of this tool is to transfer files, this section is included to provide measures for mitigating the security risks, related to the tool's usage/implications (from an offensive/attacking perspective).
 
 **NOTE**: the mentioned risks are not related to this tool exclusively, but to file transfer/data exfiltration techniques via HTTP, in general
