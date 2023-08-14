@@ -1,15 +1,15 @@
 # File Download ➔ Linux ➔ Terminal
 
 **OVERVIEW**:
-  * [bash](https://github.com/lighthouseitsecurity/barabbas/wiki/DL_-_Lin_-_Terminal#bash-http) (HTTP)
-  * [curl](https://github.com/lighthouseitsecurity/barabbas/wiki/DL_-_Lin_-_Terminal#curl-http-https) (HTTP; HTTPS)
-  * [lwp-download](https://github.com/lighthouseitsecurity/barabbas/wiki/DL_-_Lin_-_Terminal#lwp-download-http) (HTTP)
-  * [nc/nc.traditional](https://github.com/lighthouseitsecurity/barabbas/wiki/DL_-_Lin_-_Terminal#ncnctraditional-http) (HTTP)
-  * [nmap](https://github.com/lighthouseitsecurity/barabbas/wiki/DL_-_Lin_-_Terminal#nmap-httphttps) (HTTP/HTTPS)
-  * [openssl](https://github.com/lighthouseitsecurity/barabbas/wiki/DL_-_Lin_-_Terminal#openssl-https) (HTTPS)
-  * [pip](https://github.com/lighthouseitsecurity/barabbas/wiki/DL_-_Lin_-_Terminal#pip-http) (HTTP)
-  * [telnet](https://github.com/lighthouseitsecurity/barabbas/wiki/DL_-_Lin_-_Terminal#telnet-http) (HTTP)
-  * [wget](https://github.com/lighthouseitsecurity/barabbas/wiki/DL_-_Lin_-_Terminal#wget-http-https) (HTTP; HTTPS)
+  * [`bash`](https://github.com/lighthouseitsecurity/barabbas/wiki/DL_-_Lin_-_Terminal#bash-http) (HTTP)
+  * [`curl`](https://github.com/lighthouseitsecurity/barabbas/wiki/DL_-_Lin_-_Terminal#curl-http-https) (HTTP; HTTPS)
+  * [`lwp-download`](https://github.com/lighthouseitsecurity/barabbas/wiki/DL_-_Lin_-_Terminal#lwp-download-http) (HTTP)
+  * [`nc`/`nc.traditional`](https://github.com/lighthouseitsecurity/barabbas/wiki/DL_-_Lin_-_Terminal#ncnctraditional-http) (HTTP)
+  * [`nmap`](https://github.com/lighthouseitsecurity/barabbas/wiki/DL_-_Lin_-_Terminal#nmap-httphttps) (HTTP/HTTPS)
+  * [`openssl`](https://github.com/lighthouseitsecurity/barabbas/wiki/DL_-_Lin_-_Terminal#openssl-https) (HTTPS)
+  * [`pip`](https://github.com/lighthouseitsecurity/barabbas/wiki/DL_-_Lin_-_Terminal#pip-http) (HTTP)
+  * [`telnet`](https://github.com/lighthouseitsecurity/barabbas/wiki/DL_-_Lin_-_Terminal#telnet-http) (HTTP)
+  * [`wget`](https://github.com/lighthouseitsecurity/barabbas/wiki/DL_-_Lin_-_Terminal#wget-http-https) (HTTP; HTTPS)
 
 **(identify supported options - Linux - file download - terminal)**
 ```
