@@ -166,7 +166,7 @@ Save
 
 [https://www.microsoft.com/en-us/edge](https://www.microsoft.com/en-us/edge)
 
-TESTED: Windows 10 (22H2)
+TESTED ON: Windows 10 (22H2)
 
 **1. clear web browser's cache**
 
