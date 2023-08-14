@@ -209,6 +209,7 @@ Sign in
     <img src="https://github.com/lighthouseitsecurity/barabbas/wiki/images/client/brows/dl/barabbas_-_client_-_brows_-_dl_-_edge_-_3-5.jpg">
   </kbd>
 </p>
+
 **5. download file**
 
 (right click target file) -> Save link as
@@ -218,3 +219,15 @@ Sign in
 Save
 
 **NOTE**: in case download fails ("Network error"), refresh web page in web browser (press F5) and repeat this step
+
+<p align="center">
+  <kbd>
+    <img src="https://github.com/lighthouseitsecurity/barabbas/wiki/images/client/brows/dl/barabbas_-_client_-_brows_-_dl_-_edge_-_4-5.jpg">
+  </kbd>
+</p>
+
+<p align="center">
+  <kbd>
+    <img src="https://github.com/lighthouseitsecurity/barabbas/wiki/images/client/brows/dl/barabbas_-_client_-_brows_-_dl_-_edge_-_5-5.jpg">
+  </kbd>
+</p>
