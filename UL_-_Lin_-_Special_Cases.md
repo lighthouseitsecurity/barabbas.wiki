@@ -1,8 +1,8 @@
 # File Upload ➔ Linux ➔ Special Cases
 
 **OVERVIEW**:
-  * [curl - large file upload](https://github.com/lighthouseitsecurity/barabbas/wiki/UL_-_Lin_-_Special_Cases#curl---large-file-upload)
-  * [wget - large file upload](https://github.com/lighthouseitsecurity/barabbas/wiki/UL_-_Lin_-_Special_Cases#wget---large-file-upload)
+  * [`curl` - large file upload](https://github.com/lighthouseitsecurity/barabbas/wiki/UL_-_Lin_-_Special_Cases#curl---large-file-upload)
+  * [`wget` - large file upload](https://github.com/lighthouseitsecurity/barabbas/wiki/UL_-_Lin_-_Special_Cases#wget---large-file-upload)
 
 ## `curl` - large file upload
 
