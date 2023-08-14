@@ -4,7 +4,7 @@
   * [curl - large file upload](https://github.com/lighthouseitsecurity/barabbas/wiki/UL_-_Lin_-_Special_Cases#curl---large-file-upload)
   * [wget - large file upload](https://github.com/lighthouseitsecurity/barabbas/wiki/UL_-_Lin_-_Special_Cases#wget---large-file-upload)
 
-## curl - large file upload
+## `curl` - large file upload
 
 * Overview:
   * encountered not that often, across various distributions, by default
@@ -170,7 +170,7 @@ export LFILE="testfile_200MB";
 touch $LFILE.tar.gz; for chunk in $(ls -1 $LFILE.tar.gz.part*); do cat $chunk >> $LFILE.tar.gz; done; tar -xvf $LFILE.tar.gz > /dev/null; echo "[*] LOCAL MD5 (SERVER): $(md5sum $LFILE)"; rm $LFILE.tar.gz; rm $LFILE.tar.gz.part*;
 ```
 
-## wget - large file upload
+## `wget` - large file upload
 
 * Overview:
   * encountered very often, across various distributions, by default
