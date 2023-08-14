@@ -1,3 +1,5 @@
+# File Download ➔ OS Agnostic ➔ Web Browsers
+
 **OVERVIEW**:
   * [Mozilla Firefox](https://github.com/lighthouseitsecurity/barabbas/wiki/DL_-_OSA_-_Web_Browsers#mozilla-firefox-http-https) (HTTP; HTTPS)
   * [Google Chrome](https://github.com/lighthouseitsecurity/barabbas/wiki/DL_-_OSA_-_Web_Browsers#google-chrome-http-https) (HTTP; HTTPS)
@@ -14,7 +16,7 @@
   * faster
   * more reliable
 
-# Mozilla Firefox (HTTP; HTTPS)
+## Mozilla Firefox (HTTP; HTTPS)
 
 [https://www.mozilla.org/en-US/firefox/browsers/](https://www.mozilla.org/en-US/firefox/browsers/)
 
@@ -86,7 +88,7 @@ Save
   </kbd>
 </p>
 
-# Google Chrome (HTTP; HTTPS)
+## Google Chrome (HTTP; HTTPS)
 
 [https://www.google.com/chrome/index.html](https://www.google.com/chrome/index.html)
 
@@ -160,7 +162,7 @@ Save
   </kbd>
 </p>
 
-# Microsoft Edge (HTTP; HTTPS)
+## Microsoft Edge (HTTP; HTTPS)
 
 [https://www.microsoft.com/en-us/edge](https://www.microsoft.com/en-us/edge)
 
