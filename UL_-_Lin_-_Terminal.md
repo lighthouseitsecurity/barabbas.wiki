@@ -28,7 +28,7 @@ TESTED ON: Kali 2023.2
 
 **1. [CLIENT] open terminal session**
 
-(open terminal window)
+*(open terminal window)*
 
 **2. [CLIENT] specify file transfer parameters**
 
@@ -79,7 +79,7 @@ TESTED ON: Kali 2023.2
 
 **1. [CLIENT] open terminal session**
 
-(open terminal window)
+*(open terminal window)*
 
 **2. [CLIENT] specify file transfer parameters**
 
@@ -112,7 +112,7 @@ echo "[*] LOCAL MD5 (CLIENT): $(md5sum $PWD/$LFILE | cut -d ' ' -f1)"; res=$(cur
 
 **1. [CLIENT] open terminal session**
 
-(open terminal window)
+*(open terminal window)*
 
 **2. [CLIENT] specify file transfer parameters**
 
@@ -133,7 +133,7 @@ echo "[*] LOCAL MD5 (CLIENT): $(md5sum $PWD/$LFILE | cut -d ' ' -f1)"; res=$(cur
 
 **1. [CLIENT] open terminal session**
 
-(open terminal window)
+*(open terminal window)*
 
 **2. [CLIENT] specify file transfer parameters**
 
@@ -166,7 +166,7 @@ echo "[*] LOCAL MD5 (CLIENT): $(md5sum $PWD/$LFILE | cut -d ' ' -f1)"; res=$(cur
 
 **1. [CLIENT] open terminal session**
 
-(open terminal window)
+*(open terminal window)*
 
 **2. [CLIENT] specify file transfer parameters**
 
@@ -196,7 +196,7 @@ TESTED ON: Kali 2023.2
 
 **1. [CLIENT] open terminal session**
 
-(open terminal window)
+*(open terminal window)*
 
 **2. [CLIENT] specify file transfer parameters**
 
@@ -257,7 +257,7 @@ TESTED ON: Kali 2023.2
 
 **1. [CLIENT] open terminal session**
 
-(open terminal window)
+*(open terminal window)*
 
 **2. [CLIENT] specify file transfer parameters**
 
@@ -290,7 +290,7 @@ echo "[*] LOCAL MD5 (CLIENT): $(md5sum $PWD/$LFILE | cut -d ' ' -f1)"; nmap -p $
 
 **1. [CLIENT] open terminal session**
 
-(open terminal window)
+*(open terminal window)*
 
 **2. [CLIENT] specify file transfer parameters**
 
@@ -322,7 +322,7 @@ TESTED ON: Kali 2023.2
 
 **1. [CLIENT] open terminal session**
 
-(open terminal window)
+*(open terminal window)*
 
 **2. [CLIENT] specify file transfer parameters**
 
@@ -382,7 +382,7 @@ TESTED ON: Kali 2023.2
 
 **1. [CLIENT] open terminal session**
 
-(open terminal window)
+*(open terminal window)*
 
 **2. [CLIENT] specify file transfer parameters**
 
@@ -435,7 +435,7 @@ TESTED ON: Kali 2023.2
 
 **1. [CLIENT] open terminal session**
 
-(open terminal window)
+*(open terminal window)*
 
 **2. [CLIENT] specify file transfer parameters**
 
@@ -468,7 +468,7 @@ echo "[*] LOCAL MD5 (CLIENT): $(md5sum $PWD/$LFILE | cut -d ' ' -f1)"; marker=$(
 
 **1. [CLIENT] open terminal session**
 
-(open terminal window)
+*(open terminal window)*
 
 **2. [CLIENT] specify file transfer parameters**
 
