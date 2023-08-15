@@ -620,7 +620,7 @@ certutil.exe -hashfile %CD%\%RFILE% MD5
 TESTED ON: Windows Server 2022 (21H2; AD Domain Services role)
 
 **NOTES**:
-  * target OS requirements
+  * target OS requirements:
     * Server: AD Domain Services role
     * Desktop: AD LDS role
   * modifies running Active Directory configuration - DO NOT USE IN PRODUCTION ENVIRONMENT
