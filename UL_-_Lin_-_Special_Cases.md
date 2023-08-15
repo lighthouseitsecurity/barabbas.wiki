@@ -174,7 +174,7 @@ touch $LFILE.tar.gz; for chunk in $(ls -1 $LFILE.tar.gz.part*); do cat $chunk >>
 
 * Overview:
   * encountered very often, across various distributions, by default
-  * at the time of writing, wget does not support `POST`-ing data using `multipart/form-data`
+  * at the time of writing, does not support `POST`-ing data using `multipart/form-data`
     * existing options for file upload (`--post-file`, `--body-file`) use unsupported upload technique (`application/x-www-form-urlencoded`)
     * solved, by manually constructing the `POST` request body and adding required HTTP request headers
   * for X.509 certificate validation to work, its `Common Name` field must contain a locally DNS-resolvable hostname/FQDN
