@@ -353,7 +353,7 @@ export LFILE=testfile_200MB; cat $PWD/${LFILE}.b64 | base64 -d > $PWD/$LFILE; rm
 
 **NOTES**:
   * works with self-signed X.509 certificates
-  * upon upload, an error will appear in stdout, which can be ignored (i.e. file successfully downloaded)
+  * upon upload, an error will appear in stdout, which can be ignored (i.e. file successfully uploaded)
 
 <p align="center">
   <kbd>
