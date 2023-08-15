@@ -38,7 +38,7 @@ barabbas -i 192.168.5.11 -a 192.168.5.16 -up testuser:testpass -cn testhost
 
 **2. [CLIENT] open PowerShell session**
 
-(open command prompt with **local administrative privileges**)
+*(open command prompt with **local administrative privileges**)*
 
 ```
 powershell.exe -ep bypass -nop
@@ -107,7 +107,7 @@ barabbas -i 192.168.5.11 -a 192.168.5.16 -up testuser:testpass -cn testhost
 
 **2. [CLIENT] open PowerShell session**
 
-(open command prompt)
+*(open command prompt)*
 
 ```
 powershell.exe -ep bypass -nop
@@ -172,7 +172,7 @@ barabbas -i 192.168.5.11 -a 192.168.5.16 -up testuser:testpass -cn testhost
 
 **2. [CLIENT] open PowerShell session**
 
-(open command prompt with **local administrative privileges**)
+*(open command prompt with **local administrative privileges**)*
 
 ```
 powershell.exe -ep bypass -nop
@@ -241,7 +241,7 @@ barabbas -i 192.168.5.11 -a 192.168.5.16 -up testuser:testpass -cn testhost
 
 **2. [CLIENT] open PowerShell session**
 
-(open command prompt)
+*(open command prompt)*
 
 ```
 powershell.exe -ep bypass -nop
@@ -300,7 +300,7 @@ barabbas -i 192.168.5.11 -a 192.168.5.16 -up testuser:testpass -cn testhost
 
 **2. [CLIENT] open PowerShell session**
 
-(open command prompt with **local administrative privileges**)
+*(open command prompt with **local administrative privileges**)*
 
 ```
 powershell.exe -ep bypass -nop
@@ -369,7 +369,7 @@ barabbas -i 192.168.5.11 -a 192.168.5.16 -up testuser:testpass -cn testhost
 
 **2. [CLIENT] open PowerShell session**
 
-(open command prompt)
+*(open command prompt)*
 
 ```
 powershell.exe -ep bypass -nop
@@ -420,7 +420,7 @@ barabbas -da -de -p 80 -i 192.168.5.11 -a 192.168.5.16
 
 **2. [CLIENT] open PowerShell session**
 
-(open command prompt)
+*(open command prompt)*
 
 ```
 powershell.exe -ep bypass -nop
@@ -480,7 +480,7 @@ barabbas -da -de -p 80 -i 192.168.5.11 -a 192.168.5.16
 
 **2. [CLIENT] open PowerShell session**
 
-(open command prompt)
+*(open command prompt)*
 
 ```
 powershell.exe -ep bypass -nop
