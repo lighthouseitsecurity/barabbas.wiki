@@ -28,7 +28,7 @@ TESTED ON: Windows 10 (22H2); Windows Server 2022 (21H2)
 
 **1. [CLIENT] open cmd session**
 
-(open command prompt)
+*(open command prompt)*
 
 **2. [CLIENT] specify file transfer parameters**
 
@@ -73,7 +73,7 @@ certutil.exe -hashfile %CD%\%LFILE% MD5
 
 **1. [CLIENT] open cmd session**
 
-(open command prompt)
+*(open command prompt)*
 
 **2. [CLIENT] specify file transfer parameters**
 
@@ -111,15 +111,15 @@ TESTED ON: Windows 10 (22H2); Windows Server 2022 (21H2)
     * `PUT`
   * HTTPS working with self-signed X.509 certificate
     * install certificate in certificate store, under *Current User -> Trusted Root Certification Authorities*
-    * hostname in certificate must be either
-      * DNS resolvable
-      * IP address
+    * its Common Name field must contain, either:
+      * DNS resolvable hostname
+      * IP address of web server
 
 ### (`HTTP PUT` - HTTP/HTTPS)
 
 **1. [CLIENT] open cmd session**
 
-(open command prompt)
+*(open command prompt)*
 
 **2. [CLIENT] specify file transfer parameters**
 
@@ -157,7 +157,7 @@ certutil.exe -hashfile %CD%\%LFILE% MD5
 
 **1. [CLIENT] open cmd session**
 
-(open command prompt)
+*(open command prompt)*
 
 **2. [CLIENT] specify file transfer parameters**
 
