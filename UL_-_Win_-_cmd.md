@@ -23,6 +23,7 @@ TESTED ON: Windows 10 (22H2); Windows Server 2022 (21H2)
     * restart web server (barabbas)
   * when uploading via HTTPS, copy target file to (current) user directory
     * may result with an error, otherwise
+  * orders of magnitude slower than its PowerShell counterpart (`Start-BitsTransfer`; not further analyzed)
 
 ### (HTTP/HTTPS)
 
