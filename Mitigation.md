@@ -33,6 +33,8 @@ Although the purpose of this tool is to transfer files, this section is included
       * monitor user behavior
   * perform external network infrastructure penetration tests, on a regular (periodic) basis
 
+<br>
+
 [1] [https://en.wikipedia.org/wiki/Principle_of_least_privilege](https://en.wikipedia.org/wiki/Principle_of_least_privilege)
 
 [2] [https://gtfobins.github.io/](https://gtfobins.github.io/)
