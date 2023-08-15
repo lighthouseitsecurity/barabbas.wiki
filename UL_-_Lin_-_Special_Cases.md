@@ -36,7 +36,7 @@ barabbas -i 192.168.5.11 -a 192.168.5.13 -up testuser:testpass -cn testhost
 
 **2. [CLIENT] open terminal session**
 
-(open terminal window with **local administrative privileges**)
+*(open terminal window with **local administrative privileges**)*
 
 **3. [CLIENT] specify file transfer parameters**
 
@@ -95,7 +95,7 @@ barabbas -i 192.168.5.11 -a 192.168.5.13 -up testuser:testpass -cn 192.168.5.11
 
 **2. [CLIENT] open terminal session**
 
-(open terminal window)
+*(open terminal window)*
 
 **3. [CLIENT] specify file transfer parameters**
 
@@ -142,7 +142,7 @@ barabbas -i 192.168.5.11 -a 192.168.5.13 -up testuser:testpass -cn testhost
 
 **2. [CLIENT] open terminal session**
 
-(open terminal window)
+*(open terminal window)*
 
 **3. [CLIENT] specify file transfer parameters**
 
@@ -203,7 +203,7 @@ barabbas -i 192.168.5.11 -a 192.168.5.13 -up testuser:testpass -cn testhost
 
 **2. [CLIENT] open terminal session**
 
-(open terminal window with **local administrative privileges**)
+*(open terminal window with **local administrative privileges**)*
 
 **3. [CLIENT] specify file transfer parameters**
 
@@ -262,7 +262,7 @@ barabbas -i 192.168.5.11 -a 192.168.5.13 -up testuser:testpass -cn testhost
 
 **2. [CLIENT] open terminal session**
 
-(open terminal window)
+*(open terminal window)*
 
 **3. [CLIENT] specify file transfer parameters**
 
