@@ -281,7 +281,7 @@ chunk_count=$(ls -1 CHUNK_* | grep "$LFILE" | wc -l); cat CHUNK_1_"$LFILE".zip >
     * a locally DNS-resolvable hostname/FQDN
       * solved, by modifying the `hosts` file (requires local administrative privileges)
     * the IP address of the listening network interface (that is being accessed; requires local administrative privileges)
-      * NOTE: no real advantage is gained, since the client still must be executed with elevated privileges (i.e. only avoids writing to `hosts` file)
+      * **NOTE**: no real advantage is gained, since the client still must be executed with elevated privileges (i.e. only avoids writing to `hosts` file)
   * works good/reliable
   * very fast (compared to `Invoke-RestMethod` and `Invoke-WebRequest`)
 
