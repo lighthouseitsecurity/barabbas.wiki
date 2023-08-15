@@ -961,7 +961,7 @@ $tmp="${RFILE}.b64"; $res=(New-Object -TypeName System.Net.WebClient).DownloadSt
 ```
 
 **NOTE**: if using HTTPS, replace `http` with `https`
-  * target web server must host base64-encoded version of target file (with ".b64" appended to filename)
+  * target web server must host base64-encoded version of target file (with `.b64` appended to filename)
 
 **5. [CLIENT] wait for file to finish downloading**
 
@@ -1137,7 +1137,7 @@ $tmp="${RFILE}.b64"; $res=([System.IO.StreamReader]::new([System.Net.WebRequest]
 ```
 
 **NOTE**: if using HTTPS, replace `http` with `https`
-  * target web server must host base64-encoded version of target file (with ".b64" appended to filename)
+  * target web server must host base64-encoded version of target file (with `.b64` appended to filename)
 
 **5. [CLIENT] wait for file to finish downloading**
 
@@ -1489,7 +1489,7 @@ $tmp="${RFILE}.b64"; $dl=(New-Object -ComObject WinHttp.WinHttpRequest.5.1); $dl
 ```
 
 **NOTE**: if using HTTPS, replace `http` with `https`
-  * target web server must host base64-encoded version of target file (with ".b64" appended to filename)
+  * target web server must host base64-encoded version of target file (with `.b64` appended to filename)
 
 **5. [CLIENT] wait for file to finish downloading**
 
