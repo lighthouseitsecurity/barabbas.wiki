@@ -49,7 +49,7 @@ cat $LFILE | base64 -w0 > ${LFILE}.b64;
 
 **2. [CLIENT] open cmd session**
 
-(open command prompt)
+*(open command prompt)*
 
 **3. [CLIENT] specify file transfer parameters**
 
@@ -107,7 +107,7 @@ TESTED ON: Windows 10 (22H2)
 
 **1. [CLIENT] open cmd session**
 
-(open command prompt)
+*(open command prompt)*
 
 **2. [CLIENT] specify file transfer parameters**
 
@@ -151,7 +151,7 @@ TESTED ON: Windows 10 (22H2); Windows Server 2022 (21H2)
 
 **1. [CLIENT] open cmd session**
 
-(open command prompt)
+*(open command prompt)*
 
 **2. [CLIENT] specify file transfer parameters**
 
@@ -222,7 +222,7 @@ TESTED ON: Windows 10 (22H2)
 
 **1. [CLIENT] open cmd session**
 
-(open command prompt)
+*(open command prompt)*
 
 **2. [CLIENT] specify file transfer parameters**
 
@@ -290,7 +290,7 @@ TESTED ON: Windows 10 (22H2); Windows Server 2022 (21H2)
 
 **1. [CLIENT] open cmd session**
 
-(open command prompt)
+*(open command prompt)*
 
 **2. [CLIENT] specify file transfer parameters**
 
@@ -339,7 +339,7 @@ certutil.exe -hashfile %CD%\%RFILE% MD5
 
 **1. [CLIENT] open cmd session**
 
-(open command prompt)
+*(open command prompt)*
 
 **2. [CLIENT] specify file transfer parameters**
 
@@ -417,7 +417,7 @@ TESTED ON: Windows 10 (22H2); Windows Server 2022 (21H2)
 
 **1. [CLIENT] open cmd session**
 
-(open command prompt)
+*(open command prompt)*
 
 **2. [CLIENT] specify file transfer parameters**
 
@@ -459,7 +459,7 @@ TESTED ON: Windows 10 (22H2); Windows Server 2022 (21H2)
 
 **1. [CLIENT] open cmd session**
 
-(open command prompt)
+*(open command prompt)*
 
 **2. [CLIENT] specify file transfer parameters**
 
@@ -516,7 +516,7 @@ TESTED ON: Windows 10 (22H2); Windows Server 2022 (21H2)
 
 **1. [CLIENT] open cmd session**
 
-(open command prompt)
+*(open command prompt)*
 
 **2. [CLIENT] specify file transfer parameters**
 
@@ -570,7 +570,7 @@ TESTED ON: Windows 10 (22H2); Windows Server 2022 (21H2)
 
 **1. [CLIENT] open cmd session**
 
-(open command prompt)
+*(open command prompt)*
 
 **2. [CLIENT] specify file transfer parameters**
 
@@ -637,7 +637,7 @@ TESTED ON: Windows Server 2022 (21H2; AD Domain Services role)
 
 **1. [CLIENT] open cmd session**
 
-(open command prompt)
+*(open command prompt)*
 
 **2. [CLIENT] specify file transfer parameters**
 
@@ -740,7 +740,7 @@ TESTED ON: Windows 10 (22H2)
 
 **1. [CLIENT] open cmd session**
 
-(open command prompt)
+*(open command prompt)*
 
 **2. [CLIENT] specify file transfer parameters**
 
@@ -793,7 +793,7 @@ TESTED ON: Windows 10 (22H2); Windows Server 2022 (21H2)
 
 **1. [CLIENT] open cmd session**
 
-(open command prompt)
+*(open command prompt)*
 
 **2. [CLIENT] specify file transfer parameters**
 
@@ -846,7 +846,7 @@ cat $LFILE | base64 -w0 > ${LFILE}.b64.html;
 
 **2. [CLIENT] open cmd session**
 
-(open command prompt)
+*(open command prompt)*
 
 **3. [CLIENT] specify file transfer parameters**
 
@@ -915,7 +915,7 @@ TESTED ON: Windows 10 (22H2); Windows Server 2022 (21H2)
 
 **1. [CLIENT] open cmd session**
 
-(open command prompt)
+*(open command prompt)*
 
 **2. [CLIENT] specify file transfer parameters**
 
@@ -976,7 +976,7 @@ TESTED ON: Windows 10 (22H2); Windows Server 2022 (21H2)
 
 **1. [CLIENT] open cmd session**
 
-(open command prompt)
+*(open command prompt)*
 
 **2. [CLIENT] specify file transfer parameters**
 
@@ -1038,7 +1038,7 @@ TESTED ON: Windows 10 (22H2); Windows Server 2022 (21H2)
 
 **1. [CLIENT] open cmd session**
 
-(open command prompt)
+*(open command prompt)*
 
 **2. [CLIENT] specify file transfer parameters**
 
@@ -1095,7 +1095,7 @@ TESTED ON: Windows 10 (22H2); Windows Server 2022 (21H2)
 
 **1. [CLIENT] open cmd session**
 
-(open command prompt)
+*(open command prompt)*
 
 **2. [CLIENT] specify file transfer parameters**
 
