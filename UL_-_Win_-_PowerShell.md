@@ -38,7 +38,7 @@ TESTED ON: Windows 10 (22H2); Windows Server 2022 (21H2)
 
 **1. [CLIENT] open PowerShell session**
 
-(open command prompt)
+*(open command prompt)*
 
 ```
 powershell.exe -ep bypass -nop
@@ -86,7 +86,7 @@ cat ${LFILE}.b64 | base64 -d > $LFILE; rm ${LFILE}.b64; md5sum $LFILE;
 
 **1. [CLIENT] open PowerShell session**
 
-(open command prompt)
+*(open command prompt)*
 
 ```
 powershell.exe -ep bypass -nop
@@ -126,7 +126,7 @@ cat ${LFILE}.b64 | base64 -d > $LFILE; rm ${LFILE}.b64; md5sum $LFILE;
 
 **1. [CLIENT] open PowerShell session**
 
-(open command prompt with **local administrative privileges**)
+*(open command prompt with **local administrative privileges**)*
 
 ```
 powershell.exe -ep bypass -nop
@@ -196,7 +196,7 @@ TESTED ON: Windows 10 (22H2); Windows Server 2022 (21H2)
 
 **1. [CLIENT] open PowerShell session**
 
-(open command prompt)
+*(open command prompt)*
 
 ```
 powershell.exe -ep bypass -nop
@@ -244,7 +244,7 @@ cat ${LFILE}.b64 | base64 -d > $LFILE; rm ${LFILE}.b64; md5sum $LFILE;
 
 **1. [CLIENT] open PowerShell session**
 
-(open command prompt)
+*(open command prompt)*
 
 ```
 powershell.exe -ep bypass -nop
@@ -284,7 +284,7 @@ cat ${LFILE}.b64 | base64 -d > $LFILE; rm ${LFILE}.b64; md5sum $LFILE;
 
 **1. [CLIENT] open PowerShell session**
 
-(open command prompt with **local administrative privileges**)
+*(open command prompt with **local administrative privileges**)*
 
 ```
 powershell.exe -ep bypass -nop
@@ -352,7 +352,7 @@ TESTED ON: Windows 10 (22H2); Windows Server 2022 (21H2)
 
 **1. [CLIENT] open PowerShell session**
 
-(open command prompt)
+*(open command prompt)*
 
 ```
 powershell.exe -ep bypass -nop
@@ -400,7 +400,7 @@ cat ${LFILE}.b64 | base64 -d > $LFILE; rm ${LFILE}.b64; md5sum $LFILE;
 
 **1. [CLIENT] open PowerShell session**
 
-(open command prompt with **local administrative privileges**)
+*(open command prompt with **local administrative privileges**)*
 
 ```
 powershell.exe -ep bypass -nop
@@ -468,7 +468,7 @@ TESTED ON: Windows 10 (22H2); Windows Server 2022 (21H2)
 
 **1. [CLIENT] open PowerShell session**
 
-(open command prompt)
+*(open command prompt)*
 
 ```
 powershell.exe -ep bypass -nop
@@ -516,7 +516,7 @@ cat ${LFILE}.b64 | base64 -d > $LFILE; rm ${LFILE}.b64; md5sum $LFILE;
 
 **1. [CLIENT] open PowerShell session**
 
-(open command prompt with **local administrative privileges**)
+*(open command prompt with **local administrative privileges**)*
 
 ```
 powershell.exe -ep bypass -nop
@@ -584,7 +584,7 @@ TESTED ON: Windows 10 (22H2); Windows Server 2022 (21H2)
 
 **1. [CLIENT] open PowerShell session**
 
-(open command prompt)
+*(open command prompt)*
 
 ```
 powershell.exe -ep bypass -nop
@@ -631,7 +631,7 @@ echo "[*] LOCAL MD5 (CLIENT): $((Get-FileHash $LFILE -Algorithm MD5).Hash)"; Sta
 
 **1. [CLIENT] open PowerShell session**
 
-(open command prompt with **local administrative privileges**)
+*(open command prompt with **local administrative privileges**)*
 
 ```
 powershell.exe -ep bypass -nop
@@ -694,7 +694,7 @@ TESTED ON: Windows 10 (22H2); Windows Server 2022 (21H2)
 
 **1. [CLIENT] open PowerShell session**
 
-(open command prompt)
+*(open command prompt)*
 
 ```
 powershell.exe -ep bypass -nop
@@ -735,7 +735,7 @@ echo "[*] LOCAL MD5 (CLIENT): $((Get-FileHash $LFILE -Algorithm MD5).Hash)"; $re
 
 **1. [CLIENT] open PowerShell session**
 
-(open command prompt)
+*(open command prompt)*
 
 ```
 powershell.exe -ep bypass -nop
@@ -768,7 +768,7 @@ echo "[*] LOCAL MD5 (CLIENT): $((Get-FileHash $LFILE -Algorithm MD5).Hash)"; $re
 
 **1. [CLIENT] open PowerShell session**
 
-(open command prompt with **local administrative privileges**)
+*(open command prompt with **local administrative privileges**)*
 
 ```
 powershell.exe -ep bypass -nop
@@ -827,7 +827,7 @@ TESTED ON: Windows 10 (22H2); Windows Server 2022 (21H2)
 
 **1. [CLIENT] open PowerShell session**
 
-(open command prompt)
+*(open command prompt)*
 
 ```
 powershell.exe -ep bypass -nop
@@ -875,7 +875,7 @@ cat ${LFILE}.b64 | base64 -d > $LFILE; rm ${LFILE}.b64; md5sum $LFILE;
 
 **1. [CLIENT] open PowerShell session**
 
-(open command prompt with **local administrative privileges**)
+*(open command prompt with **local administrative privileges**)*
 
 ```
 powershell.exe -ep bypass -nop
