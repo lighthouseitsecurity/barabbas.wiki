@@ -507,7 +507,7 @@ TESTED ON: Windows 10 (22H2); Windows Server 2022 (21H2)
 
 **NOTES**:
   * upon download, an error popup window will appear, which can be ignored (i.e. file successfully downloaded)
-  * downloaded file saved in one of following directories
+  * downloaded file saved in one of following directories:
     * `%LOCALAPPDATA%\Microsoft\Windows\INetCache\<RANDOM-8-CHAR-DIRECTORY>`
     * `%LOCALAPPDATA%\Microsoft\Windows\INetCache\IE\<RANDOM-8-CHAR-DIRECTORY>`
   * HTTPS does not seem to work (unrelated to validity of X.509 certificate; not further analyzed)
@@ -964,7 +964,7 @@ TESTED ON: Windows 10 (22H2); Windows Server 2022 (21H2)
 
 **NOTES**:
   * multiple popup windows appear (related to Internet Explorer/Edge)
-  * depending on the download scenario, downloaded file saved in one of following directories
+  * depending on the download scenario, downloaded file saved in one of following directories:
     * Edge's download directory
     * Internet Explorer's download directory
     * somewhere within `%LOCALAPPDATA%\Microsoft\Windows\INetCache\`
