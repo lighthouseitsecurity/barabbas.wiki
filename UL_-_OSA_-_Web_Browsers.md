@@ -24,13 +24,13 @@ TESTED OS: Windows 10 (22H2)
 
 **1. clear web browser's cache**
 
-(Ctrl+Shift+Del)
+*(Ctrl+Shift+Del)*
 
-Time range to clear: -> (select) Everything
+*Time range to clear: -> (select) Everything*
 
-(mark all checkboxes)
+*(mark all checkboxes)*
 
-Clear Now
+*Clear Now*
 
 <p align="center">
   <kbd>
@@ -44,7 +44,7 @@ Clear Now
 
 **3. accept self-signed X.509 certificate**
 
-Advanced... -> Accept the Risk and Continue
+*Advanced... -> Accept the Risk and Continue*
 
 <p align="center">
   <kbd>
@@ -54,11 +54,11 @@ Advanced... -> Accept the Risk and Continue
 
 **4. [optional] provide credentials**
 
-Username -> (provide username from barabbas output)
+*Username -> (provide username from barabbas output)*
 
-Password -> (provide password from barabbas output)
+*Password -> (provide password from barabbas output)*
 
-Sign in
+*Sign in*
 
 <p align="center">
   <kbd>
@@ -68,11 +68,11 @@ Sign in
 
 **5. upload file**
 
-Browse... -> (select target file) -> Open
+*Browse... -> (select target file) -> Open*
 
-Upload
+*Upload*
 
-**NOTE**: also possible to drag and drop target file to "Browse..." button, instead
+**NOTE**: also possible to drag and drop the target file to the *Browse...* button, instead
 
 <p align="center">
   <kbd>
@@ -84,7 +84,7 @@ Upload
 
 `certutil.exe -hashfile testfile_200MB md5`
 
-(confirm resulting value equal to value displayed in "File Upload Status" page)
+*(confirm resulting value equal to value displayed in "File Upload Status" page)*
 
 <p align="center">
   <kbd>
@@ -106,15 +106,15 @@ TESTED ON: Windows 10 (22H2)
 
 **1. clear web browser's cache**
 
-(Ctrl+Shift+Del)
+*(Ctrl+Shift+Del)*
 
-[tab] Advanced
+*[tab] Advanced*
 
-Time range -> (select) All time
+*Time range -> (select) All time*
 
-(mark all checkboxes)
+*(mark all checkboxes)*
 
-Clear data
+*Clear data*
 
 <p align="center">
   <kbd>
@@ -128,7 +128,7 @@ Clear data
 
 **3. accept self-signed X.509 certificate**
 
-Advanced -> Proceed to (target) (unsafe)
+*Advanced -> Proceed to (target) (unsafe)*
 
 <p align="center">
   <kbd>
@@ -138,11 +138,11 @@ Advanced -> Proceed to (target) (unsafe)
 
 **4. [optional] provide credentials**
 
-Username -> (provide username from barabbas output)
+*Username -> (provide username from barabbas output)*
 
-Password -> (provide password from barabbas output)
+*Password -> (provide password from barabbas output)*
 
-Sign in
+*Sign in*
 
 <p align="center">
   <kbd>
@@ -152,11 +152,11 @@ Sign in
 
 **5. upload file**
 
-Choose File -> (select target file) -> Open
+*Choose File -> (select target file) -> Open*
 
-Upload
+*Upload*
 
-**NOTE**: also possible to drag and drop target file to "Browse..." button, instead
+**NOTE**: also possible to drag and drop the target file to the *Browse...* button, instead
 
 <p align="center">
   <kbd>
@@ -168,7 +168,7 @@ Upload
 
 `certutil.exe -hashfile testfile_200MB md5`
 
-(confirm resulting value equal to value displayed in "File Upload Status" page)
+*(confirm resulting value equal to value displayed in "File Upload Status" page)*
 
 <p align="center">
   <kbd>
@@ -190,13 +190,13 @@ TESTED ON: Windows 10 (22H2)
 
 **1. clear web browser's cache**
 
-(Ctrl+Shift+Del)
+*(Ctrl+Shift+Del)*
 
-Time range -> (select) All time
+*Time range -> (select) All time*
 
-(mark all checkboxes)
+*(mark all checkboxes)*
 
-Clear now
+*Clear now*
 
 <p align="center">
   <kbd>
@@ -210,7 +210,7 @@ Clear now
 
 **3. accept self-signed X.509 certificate**
 
-Advanced -> Continue to (target) (unsafe)
+*Advanced -> Continue to (target) (unsafe)*
 
 <p align="center">
   <kbd>
@@ -220,11 +220,11 @@ Advanced -> Continue to (target) (unsafe)
 
 **4. [optional] provide credentials**
 
-Username -> (provide username from barabbas output)
+*Username -> (provide username from barabbas output)*
 
-Password -> (provide password from barabbas output)
+*Password -> (provide password from barabbas output)*
 
-Sign in
+*Sign in*
 
 <p align="center">
   <kbd>
@@ -234,11 +234,11 @@ Sign in
 
 **5. upload file**
 
-Choose File -> (select target file) -> Open
+*Choose File -> (select target file) -> Open*
 
-Upload
+*Upload*
 
-**NOTE**: also possible to drag and drop target file to "Browse..." button, instead
+**NOTE**: also possible to drag and drop the target file to the *Browse...* button, instead
 
 <p align="center">
   <kbd>
@@ -250,7 +250,7 @@ Upload
 
 `certutil.exe -hashfile testfile_200MB md5`
 
-(confirm resulting value equal to value displayed in "File Upload Status" page)
+*(confirm resulting value equal to value displayed in "File Upload Status" page)*
 
 <p align="center">
   <kbd>
