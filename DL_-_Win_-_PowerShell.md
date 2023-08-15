@@ -916,10 +916,10 @@ Get-ChildItem -Path "Cert:\LocalMachine\Root" | Where-Object {$_.Subject -match 
 TESTED ON: Windows 10 (22H2); Windows Server 2022 (21H2)
 
 **NOTES**:
-  ** .NET class method
-  ** using base64 encoding to avoid various complications with file transfer (not further analyzed)
-  ** using certutil.exe over PowerShell for base64 decoding to avoid performance issues with decoding (larger files)
-    ** for a pure PowerShell solution replace the `certutil.exe` command with `[System.Convert]::FromBase64String((Get-Content $tmp)) | Set-Content -Encoding Byte $RFILE;`
+  * .NET class method
+  * using base64 encoding to avoid various complications with file transfer (not further analyzed)
+  * using certutil.exe over PowerShell for base64 decoding to avoid performance issues with decoding (larger files)
+    * for a pure PowerShell solution replace the `certutil.exe` command with `[System.Convert]::FromBase64String((Get-Content $tmp)) | Set-Content -Encoding Byte $RFILE;`
   * HTTPS working with self-signed X.509 certificate
     * install certificate in certificate store, under *Current User -> Trusted Root Certification Authorities*
     * its `Common Name` field must contain, either:
