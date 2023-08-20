@@ -1,6 +1,6 @@
 # File Download ➔ OS Agnostic
 
-This chapter documents all clients, tested for file download (SERVER ➔ CLIENT) via HTTP from a system, which has platform-independent (i.e. cross-platform [1]) support. It contains the following subchapters:
+This chapter documents all clients, tested for file download (SERVER ➔ CLIENT) via HTTP, from a system, which has platform-independent (i.e. cross-platform [1]) support. It contains the following subchapters:
 * [Scripting Languages](https://github.com/lighthouseitsecurity/barabbas/wiki/DL_-_OSA_-_Scripting_Languages#file-download--os-agnostic--scripting-languages)
 * [Web Browsers](https://github.com/lighthouseitsecurity/barabbas/wiki/DL_-_OSA_-_Web_Browsers#file-download--os-agnostic--web-browsers)
 
