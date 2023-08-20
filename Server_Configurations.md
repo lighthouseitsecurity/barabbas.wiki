@@ -10,7 +10,7 @@ In addition, to any of them, it is possible to further specify:
 * the credentials, used for client authentication (```-up USERNAME:PASSWORD```)
   * default: randomly generated (username; password)
 * the predefined X.509 certificate (```-c X509_CERT_PATH```)
-  * default: randomly generated, self-signed
+  * default: randomly generated, self signed
 * the randomly generated self-signed X.509 certificate's Common Name (```-cn TEMP_X509_CN```)
   * default: OS hostname
 * the web root directory (```-w WEB_ROOT_PATH```)
