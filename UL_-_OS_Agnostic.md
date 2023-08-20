@@ -1,6 +1,6 @@
 # File Upload ➔ OS Agnostic
 
-This chapter documents all clients, tested for file upload (CLIENT ➔ SERVER) via HTTP from a system, which has support for scripting/programming languages, which are platform independent (i.e. cross platform [1]). It contains the following subchapters:
+This chapter documents all clients, tested for file upload (CLIENT ➔ SERVER) via HTTP, from a system, which has platform-independent (i.e. cross-platform [1]) support. It contains the following subchapters:
 * [Scripting Languages](https://github.com/lighthouseitsecurity/barabbas/wiki/UL_-_OSA_-_Scripting_Languages#file-upload--os-agnostic--scripting-languages)
 * [Web Browsers](https://github.com/lighthouseitsecurity/barabbas/wiki/UL_-_OSA_-_Web_Browsers#file-upload--os-agnostic--web-browsers)
 
