@@ -9,7 +9,7 @@ In addition, to any of them, it is possible to further specify:
   * default: 443
 * the credentials, used for client authentication (```-up USERNAME:PASSWORD```)
   * default: randomly generated (username; password)
-* the predefined X509 certificate (```-c X509_CERT_PATH```)
+* the predefined X.509 certificate (```-c X509_CERT_PATH```)
   * default: randomly generated, self-signed
 * the randomly generated self-signed X.509 certificate's Common Name (```-cn TEMP_X509_CN```)
   * default: OS hostname
