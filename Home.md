@@ -8,9 +8,10 @@ This section is divided into the following chapters:
 * [Mitigation](https://github.com/lighthouseitsecurity/barabbas/wiki/Mitigation#mitigation)
   * covers measures for mitigating security risks, related to file transfer via HTTP
 
-It is also possible to navigate through the Wiki contents via the right-side panel (if not visible, scroll to the top of the page).
-
-**NOTE**: this project is work in progress
-  * when possible:
-    * additional HTTP file download/upload techniques will be added
-    * the tool will be updated, if required
+**NOTES**:
+  * it is also possible to navigate through the Wiki contents via the right-side panel
+    * if not visible, scroll to the top of the page
+  * this project is work in progress
+    * when possible:
+      * additional HTTP file download/upload techniques will be added
+      * the tool will be updated, if required
