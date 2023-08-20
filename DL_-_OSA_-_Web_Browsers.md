@@ -220,7 +220,7 @@ TESTED ON: Windows 10 (22H2)
 
 *Save*
 
-**NOTE**: in case download fails (*Network error*), refresh web page in web browser (press *`F5*) and repeat this step
+**NOTE**: in case download fails (*Network error*), refresh web page in web browser (press *F5*) and repeat this step
 
 <p align="center">
   <kbd>
