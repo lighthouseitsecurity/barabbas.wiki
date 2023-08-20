@@ -35,7 +35,7 @@ TESTED ON: Windows Server 2022 (21H2)
     * adds extra newlines
   * seems to work only with text files (not further tested)
     * useful for scenarios which require downloading scripts (e.g. PowerShell)
-    * workaround: base64-encode target file; download as text file (containing single text line); download and base64-decode it
+    * workaround: base64-encode target file ➔ download as text file (containing single text line) ➔ download and base64-decode it
   * HTTPS NOT working with self-signed X.509 certificate (importing to certificate store not working; not further analyzed)
 
 ### (HTTP/HTTPS)
@@ -169,7 +169,7 @@ mkdir download && cd download
 icacls.exe %CD% /deny %USERNAME%:(OI)(CI)(DE,DC)
 ```
 
-**4. [CLIENT] create configuration file (named "config")**
+**4. [CLIENT] create configuration file (named `config`)**
 
 ```
 ECHO [Connection Manager] > config
@@ -487,7 +487,7 @@ certutil.exe -hashfile %CD%\%RFILE% MD5
     * do not close
   * File Download dialog
     * select where to save file and confirm download
-      * close both windows upon download
+      * close both windows upon completion
 
 <p align="center">
   <kbd>
