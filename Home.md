@@ -1,4 +1,4 @@
-This section is divided into the following chapters:
+This Wiki covers the following topics:
 * [File Download](https://github.com/lighthouseitsecurity/barabbas/wiki/File_Download#file-download)
   * covers various clients (CLI; GUI) on Windows and Linux OS-es, used for file download via HTTP
 * [File Upload](https://github.com/lighthouseitsecurity/barabbas/wiki/File_Upload#file-upload)
