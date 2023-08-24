@@ -2,7 +2,7 @@
 
 **OVERVIEW**:
   * [`certoc.exe`](https://github.com/lighthouseitsecurity/barabbas/wiki/DL_-_Win_-_cmd#certocexe-http-https) (HTTP; HTTPS)
-  * [`certutil.exe`](https://github.com/lighthouseitsecurity/barabbas/wiki/DL_-_Win_-_cmd#certutilexe---works-http-https) (HTTP; HTTPS)
+  * [`certutil.exe`](https://github.com/lighthouseitsecurity/barabbas/wiki/DL_-_Win_-_cmd/_edit#certutilexe-http-https) (HTTP; HTTPS)
   * [`cmdl32.exe`](https://github.com/lighthouseitsecurity/barabbas/wiki/DL_-_Win_-_cmd#cmdl32exe-http-https) (HTTP; HTTPS)
   * [`ConfigSecurityPolicy.exe`](https://github.com/lighthouseitsecurity/barabbas/wiki/DL_-_Win_-_cmd#configsecuritypolicyexe-http-https) (HTTP; HTTPS)
   * [`cscript.exe`](https://github.com/lighthouseitsecurity/barabbas/wiki/DL_-_Win_-_cmd#cscriptexe-http-https) (HTTP; HTTPS)
@@ -89,7 +89,7 @@ del %CD%\%RFILE%.b64 && certutil.exe -hashfile %CD%\%RFILE% MD5
   </kbd>
 </p>
 
-## `certutil.exe` - WORKS (HTTP; HTTPS)
+## `certutil.exe` (HTTP; HTTPS)
 
 [https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/certutil](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/certutil)
 
