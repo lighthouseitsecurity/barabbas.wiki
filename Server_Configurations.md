@@ -29,7 +29,7 @@ barabbas
 
 <p align="center">
   <kbd>
-    <img src="https://github.com/lighthouseitsecurity/barabbas/wiki/images/server/configs/barabbas_-_server_-_https_authn_-_1-1.png">
+    <img src="https://github.com/lighthouseitsecurity/barabbas/wiki/images/server/configs/barabbas_-_server_-_https_authn_-_1-1.jpg">
   </kbd>
 </p>
 
