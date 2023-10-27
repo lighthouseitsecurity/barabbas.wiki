@@ -22,6 +22,8 @@ $cls='Invoke-RestMethod','Invoke-WebRequest','Start-BitsTransfer'; "[*] PowerShe
 
 ## `InternetExplorer.Application` (HTTP; HTTPS)
 
+[https://learn.microsoft.com/en-us/previous-versions/windows/internet-explorer/ie-developer/platform-apis/aa752084(v=vs.85)](https://learn.microsoft.com/en-us/previous-versions/windows/internet-explorer/ie-developer/platform-apis/aa752084(v=vs.85%29)
+
 TESTED ON: Windows 10 (22H2); Windows Server 2022 (21H2)
 
 **NOTES**:
@@ -1439,6 +1441,8 @@ Get-ChildItem -Path "Cert:\LocalMachine\Root" | Where-Object {$_.Subject -match 
 ## `WinHttp.WinHttpRequest.5.1` (HTTP; HTTPS)
 
 [https://learn.microsoft.com/en-us/windows/win32/winhttp/winhttprequest](https://learn.microsoft.com/en-us/windows/win32/winhttp/winhttprequest)
+
+[https://learn.microsoft.com/en-us/windows/win32/winhttp/about-winhttp](https://learn.microsoft.com/en-us/windows/win32/winhttp/about-winhttp)
 
 TESTED ON: Windows 10 (22H2); Windows Server 2022 (21H2)
 

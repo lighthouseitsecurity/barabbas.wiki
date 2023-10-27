@@ -26,7 +26,7 @@ TESTED ON: Windows 10 (22H2)
 
 *(Ctrl+Shift+Del)*
 
-*Time range to clear: -> (select) Everything*
+*Time range to clear: ➔ (select) Everything*
 
 *(mark all checkboxes)*
 
@@ -44,7 +44,7 @@ TESTED ON: Windows 10 (22H2)
 
 **3. accept self-signed X.509 certificate**
 
-*Advanced... -> Accept the Risk and Continue*
+*Advanced... ➔ Accept the Risk and Continue*
 
 <p align="center">
   <kbd>
@@ -54,9 +54,9 @@ TESTED ON: Windows 10 (22H2)
 
 **4. [optional] provide credentials**
 
-*Username -> (provide username from barabbas output)*
+*Username ➔ (provide username from barabbas output)*
 
-*Password -> (provide password from barabbas output)*
+*Password ➔ (provide password from barabbas output)*
 
 *Sign in*
 
@@ -68,7 +68,7 @@ TESTED ON: Windows 10 (22H2)
 
 **5. download file**
 
-*(right click target file) -> Save Link As...*
+*(right click target file) ➔ Save Link As...*
 
 *(specify output directory)*
 
@@ -100,7 +100,7 @@ TESTED ON: Windows 10 (22H2)
 
 *[tab] Advanced*
 
-*Time range -> (select) All time*
+*Time range ➔ (select) All time*
 
 *(mark all checkboxes)*
 
@@ -118,7 +118,7 @@ TESTED ON: Windows 10 (22H2)
 
 **3. accept self-signed X.509 certificate**
 
-*Advanced -> Proceed to (target) (unsafe)*
+*Advanced ➔ Proceed to (target) (unsafe)*
 
 <p align="center">
   <kbd>
@@ -128,9 +128,9 @@ TESTED ON: Windows 10 (22H2)
 
 **4. [optional] provide credentials**
 
-*Username -> (provide username from barabbas output)*
+*Username ➔ (provide username from barabbas output)*
 
-*Password -> (provide password from barabbas output)*
+*Password ➔ (provide password from barabbas output)*
 
 *Sign in*
 
@@ -142,7 +142,7 @@ TESTED ON: Windows 10 (22H2)
 
 **5. download file**
 
-*(right click target file) -> Save link as...*
+*(right click target file) ➔ Save link as...*
 
 *(specify output directory)*
 
@@ -172,7 +172,7 @@ TESTED ON: Windows 10 (22H2)
 
 *(Ctrl+Shift+Del)*
 
-*Time range -> (select) All time*
+*Time range ➔ (select) All time*
 
 *(mark all checkboxes)*
 
@@ -190,7 +190,7 @@ TESTED ON: Windows 10 (22H2)
 
 **3. accept self-signed X.509 certificate**
 
-*Advanced -> Continue to (target) (unsafe)*
+*Advanced ➔ Continue to (target) (unsafe)*
 
 <p align="center">
   <kbd>
@@ -200,9 +200,9 @@ TESTED ON: Windows 10 (22H2)
 
 **4. [optional] provide credentials**
 
-*Username -> (provide username from barabbas output)*
+*Username ➔ (provide username from barabbas output)*
 
-*Password -> (provide password from barabbas output)*
+*Password ➔ (provide password from barabbas output)*
 
 *Sign in*
 
@@ -214,7 +214,7 @@ TESTED ON: Windows 10 (22H2)
 
 **5. download file**
 
-*(right click target file) -> Save link as*
+*(right click target file) ➔ Save link as*
 
 *(specify output directory)*
 

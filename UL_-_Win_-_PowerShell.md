@@ -811,6 +811,8 @@ Get-ChildItem -Path "Cert:\LocalMachine\Root" | Where-Object {$_.Subject -match 
 
 [https://learn.microsoft.com/en-us/windows/win32/winhttp/winhttprequest](https://learn.microsoft.com/en-us/windows/win32/winhttp/winhttprequest)
 
+[https://learn.microsoft.com/en-us/windows/win32/winhttp/about-winhttp](https://learn.microsoft.com/en-us/windows/win32/winhttp/about-winhttp)
+
 TESTED ON: Windows 10 (22H2); Windows Server 2022 (21H2)
 
 **NOTES**:

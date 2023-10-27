@@ -35,7 +35,7 @@ TESTED ON: Windows Server 2022 (21H2)
     * adds extra newlines
   * seems to work only with text files (not further tested)
     * useful for scenarios which require downloading scripts (e.g. PowerShell)
-    * workaround: base64-encode target file ➔ download as text file (containing single text line) ➔ download and base64-decode it
+    * workaround: base64-encode target file ➔ download as text file (containing one line (b64 string)) ➔ base64-decode it
   * HTTPS NOT working with self-signed X.509 certificate (importing to certificate store not working; not further analyzed)
 
 ### (HTTP/HTTPS)
@@ -144,7 +144,7 @@ TESTED ON: Windows 10 (22H2); Windows Server 2022 (21H2)
 
 **NOTES**:
   * target file location specified as value of `UpdateUrl` parameter in configuration file (e.g. `UpdateUrl=https://getsamplefiles.com/download/txt/sample-1.txt`)
-  * downloaded file will be stored in `%TMP%` (changed to newly created/current directory), under `VPNXXXX.tmp` (`X` = random number or letter)
+  * downloaded file will be stored in `%TMP%` (changed to newly created/current directory), as `VPNXXXX.tmp` (`X` = random number or letter)
   * HTTPS NOT working with self-signed X.509 certificate (importing to certificate store not working; not further analyzed)
 
 ### (HTTP)
@@ -559,6 +559,8 @@ certutil.exe -hashfile %CD%\%RFILE% MD5
 
 ## `InstallUtil.exe` (HTTP)
 
+[https://learn.microsoft.com/en-us/dotnet/framework/tools/installutil-exe-installer-tool](https://learn.microsoft.com/en-us/dotnet/framework/tools/installutil-exe-installer-tool)
+
 TESTED ON: Windows 10 (22H2); Windows Server 2022 (21H2)
 
 **NOTES**:
@@ -959,6 +961,8 @@ certutil.exe -hashfile %CD%\%RFILE% MD5
 </p>
 
 ## `PresentationHost.exe` (HTTP; HTTPS)
+
+[https://learn.microsoft.com/en-us/dotnet/desktop/wpf/app-development/wpf-host-presentationhost-exe](https://learn.microsoft.com/en-us/dotnet/desktop/wpf/app-development/wpf-host-presentationhost-exe)
 
 TESTED ON: Windows 10 (22H2); Windows Server 2022 (21H2)
 
