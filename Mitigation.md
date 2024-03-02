@@ -1,8 +1,15 @@
 # Mitigation
 
-Although the purpose of this tool is to transfer files, this section is included to provide measures for mitigating the security risks, related to the tool's usage/implications (from an offensive/attacking perspective).
+<p align="justify">Although the purpose of this tool is to transfer files, this section is included to provide an overview of recommended countermeasures for addressing security risks, related to the tool's usage/implications (from an offensive/attacking perspective). It should be noted that these risks are not related to the usage of this tool, exclusively, but to file transfer/data exfiltration techniques via HTTP, in general.</p>
 
-**NOTE**: the mentioned risks are not related to this tool exclusively, but to file transfer/data exfiltration techniques via HTTP, in general
+<p align="justify">Since <i>applying preventive countermeasures</i>, to address the implied security risks, is, almost exclusively, <i>not an option</i> (disabling HTTP OS-wide), the feasible approach is to <i>apply mitigative countermeasures</i>, where relevant and possible (to <i>minimize the likelihood and impact</i> of these risks, as much as possible).
+These countermeasures can be applied <i>at various abstraction layers</i> within a computer network:</p>
+
+* System-level (i.e. at operating systems)
+* Network-level (i.e. at internal/local networks)
+* Network perimeter-level (i.e. at Internet interaction points)
+
+<p align="justify">The following chapter provides a list of recommended mitigative countermeasures, per each abstraction layer mentioned. Most of these countermeasures <i>require adapting</i> to the target environment and can be <i>implemented at various degrees</i>, depending on the <i>requirements</i>, <i>interests</i>, <i>current security maturity level</i> and <i>available resources</i> of the target organization.</p>
 
 ## Recommendations
 
