@@ -440,6 +440,8 @@ cat $PWD/$RFILE.b64 | base64 -d $PWD/$RFILE; rm $PWD/$RFILE.b64; md5sum $PWD/$RF
 
 TESTED ON: Kali 2023.2
 
+**NOTE**: `--no-check-certificate` disables X.509 certificate validation
+
 ### (HTTP)
 
 **1. [CLIENT] open terminal session**
