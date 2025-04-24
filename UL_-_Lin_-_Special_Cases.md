@@ -14,7 +14,7 @@ This chapter covers cases where previously documented methods will not work. The
 
 ## `curl` - large file upload
 
-* Overview:
+**NOTES**:
   * encountered not that often, across various distributions, by default
     * popular/widely-used tool - often additionally installed
   * for X.509 certificate validation to work, its `Common Name` field must contain one of the following:
@@ -180,7 +180,7 @@ touch $LFILE.tar.gz; for chunk in $(ls -1 $LFILE.tar.gz.part*); do cat $chunk >>
 
 ## `wget` - large file upload
 
-* Overview:
+**NOTES**:
   * encountered very often, across various distributions, by default
   * at the time of writing, does not support `POST`-ing data using `multipart/form-data`
     * existing options for file upload (`--post-file`, `--body-file`) use unsupported upload technique (`application/x-www-form-urlencoded`)
