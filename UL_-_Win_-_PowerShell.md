@@ -28,7 +28,7 @@ TESTED ON: Windows 10 (22H2); Windows Server 2022 (21H2)
       * `irm`
   * using base64 encoding to avoid various complications with file transfer (not further analyzed)
   * HTTPS working with self-signed X.509 certificate
-    * install certificate in certificate store, under *Current User -> Trusted Root Certification Authorities*
+    * install certificate in certificate store, under *Current User ➔ Trusted Root Certification Authorities*
     * its `Common Name` field must contain, either:
       * DNS resolvable hostname
       * IP address of web server
@@ -186,7 +186,7 @@ TESTED ON: Windows 10 (22H2); Windows Server 2022 (21H2)
       * `curl`
   * using base64 encoding to avoid various complications with file transfer (not further analyzed)
   * HTTPS working with self-signed X.509 certificate
-    * install certificate in certificate store, under *Current User -> Trusted Root Certification Authorities*
+    * install certificate in certificate store, under *Current User ➔ Trusted Root Certification Authorities*
     * its `Common Name` field must contain, either:
       * DNS resolvable hostname
       * IP address of web server
@@ -343,7 +343,7 @@ TESTED ON: Windows 10 (22H2); Windows Server 2022 (21H2)
     * utilises WinHTTP
   * using base64 encoding to avoid various complications with file transfer (not further analyzed)
   * HTTPS working with self-signed X.509 certificate
-    * install certificate in certificate store, under *Current User -> Trusted Root Certification Authorities*
+    * install certificate in certificate store, under *Current User ➔ Trusted Root Certification Authorities*
     * its `Common Name` field must contain, either:
       * DNS resolvable hostname
       * IP address of web server
@@ -459,7 +459,7 @@ TESTED ON: Windows 10 (22H2); Windows Server 2022 (21H2)
     * utilises WinINet
   * using base64 encoding to avoid various complications with file transfer (not further analyzed)
   * HTTPS working with self-signed X.509 certificate
-    * install certificate in certificate store, under *Current User -> Trusted Root Certification Authorities*
+    * install certificate in certificate store, under *Current User ➔ Trusted Root Certification Authorities*
     * its `Common Name` field must contain, either:
       * DNS resolvable hostname
       * IP address of web server
@@ -575,7 +575,7 @@ TESTED ON: Windows 10 (22H2); Windows Server 2022 (21H2)
   * may get stuck (BITSadmin client not starting upload)
     * restart web server (barabbas)
   * HTTPS working with self-signed X.509 certificate
-    * install certificate in certificate store, under *Current User -> Trusted Root Certification Authorities*
+    * install certificate in certificate store, under *Current User ➔ Trusted Root Certification Authorities*
     * its `Common Name` field must contain, either:
       * DNS resolvable hostname
       * IP address of web server
@@ -685,7 +685,7 @@ TESTED ON: Windows 10 (22H2); Windows Server 2022 (21H2)
 **NOTES**:
   * .NET class method
   * HTTPS working with self-signed X.509 certificate
-    * install certificate in certificate store, under *Current User -> Trusted Root Certification Authorities*
+    * install certificate in certificate store, under *Current User ➔ Trusted Root Certification Authorities*
     * its `Common Name` field must contain, either:
       * DNS resolvable hostname
       * IP address of web server
@@ -820,7 +820,7 @@ TESTED ON: Windows 10 (22H2); Windows Server 2022 (21H2)
     * utilises WinHTTP
   * using base64 encoding to avoid various complications with file transfer (not further analyzed)
   * HTTPS working with self-signed X.509 certificate
-    * install certificate in certificate store, under *Current User -> Trusted Root Certification Authorities*
+    * install certificate in certificate store, under *Current User ➔ Trusted Root Certification Authorities*
     * its `Common Name` field must contain, either:
       * DNS resolvable hostname
       * IP address of web server
