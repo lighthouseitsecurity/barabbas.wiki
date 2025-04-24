@@ -1091,6 +1091,7 @@ TESTED ON: Windows 10 (22H2); Windows Server 2022 (21H2)
 **NOTES**:
   * .NET class
   * using base64 encoding to avoid various complications with file transfer (not further analyzed)
+    * target web server must host base64-encoded version of target file (with `.b64` appended to filename)
   * using `certutil.exe` over PowerShell for base64 decoding to avoid performance issues with decoding (larger files)
     * for a pure PowerShell solution replace the `certutil.exe` command with `[System.Convert]::FromBase64String((Get-Content $tmp)) | Set-Content -Encoding Byte $RFILE;`
   * HTTPS working with self-signed X.509 certificate
@@ -1135,7 +1136,6 @@ $tmp="${RFILE}.b64"; $res=([System.IO.StreamReader]::new([System.Net.WebRequest]
 ```
 
 **NOTE**: if using HTTPS, replace `http` with `https`
-  * target web server must host base64-encoded version of target file (with `.b64` appended to filename)
 
 **5. [CLIENT] wait for file to finish downloading**
 
@@ -1188,8 +1188,6 @@ $RFILE="testfile_200MB";
 $tmp="${RFILE}.b64"; $res=([System.IO.StreamReader]::new([System.Net.WebRequest]::Create("https://${ATT_HOST}:$ATT_PORT$ATT_PATH$tmp").GetResponse().GetResponseStream()).ReadToEnd());
 ```
 
-**NOTE**: target web server must host base64-encoded version of target file (with `.b64` appended to filename)
-
 **5. [CLIENT] wait for file to finish downloading**
 
 **6. [CLIENT] base64-decode file**
@@ -1239,11 +1237,9 @@ $tmp="${RFILE}.b64"; $res=([System.IO.StreamReader]::new([System.Net.WebRequest]
 
 ```
 
-**NOTES**:
-  * target web server must host base64-encoded version of target file (with `.b64` appended to filename)
-  * the X.509 certificate's `Common Name` field must contain, either:
-    * DNS resolvable hostname
-    * IP address of web server
+**NOTE**: the X.509 certificate's `Common Name` field must contain, either:
+  * DNS resolvable hostname
+  * IP address of web server
 
 **6. [CLIENT] wait for file to finish downloading**
 
