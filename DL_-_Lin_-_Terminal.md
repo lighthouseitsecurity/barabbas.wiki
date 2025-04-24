@@ -287,8 +287,7 @@ tmp_dl_file=$(find /tmp -type f -name "$RFILE" 2>/dev/null | grep '/tmp/tmp\.' |
 
 TESTED ON: Kali 2023.2
 
-**NOTES**:
-  * works with self-signed X.509 certificates
+**NOTE**: works with self-signed X.509 certificates
   * upon download, an error will appear in stdout, which can be ignored (i.e. file successfully downloaded)
 
 ### (HTTPS)
