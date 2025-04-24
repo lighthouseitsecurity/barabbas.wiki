@@ -428,7 +428,9 @@ export LFILE=testfile_200MB; cat $PWD/${LFILE}.b64 | base64 -d > $PWD/$LFILE; rm
 
 TESTED ON: Kali 2023.2
 
-**NOTE**: existing options for file upload (`--post-file`, `--body-file`) use unsupported upload technique (`application/x-www-form-urlencoded`)
+**NOTES**:
+  * existing options for file upload (`--post-file`, `--body-file`) use unsupported upload technique (`application/x-www-form-urlencoded`)
+  * `--no-check-certificate` disables X.509 certificate validation
 
 ### (HTTP)
 
