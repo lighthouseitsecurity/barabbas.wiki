@@ -11,7 +11,7 @@
 
 ## `Invoke-RestMethod` - large file upload
 
-* Overview:
+* **NOTES**:
   * PowerShell cmdlet
     * aliases:
       * `irm`
@@ -24,8 +24,7 @@
     * using `Credentials` parameter results with errors, when uploading larger files, as observed during testing
       * workaround - manually add HTTP `Authorization` request header
   * slow (compared to `System.Net.WebClient`)
-
-**NOTE**: adjust values to target environment, as required (e.g. file chunk size)
+  * adjust values to target environment, as required (e.g. file chunk size)
 
 ### [HIGH PRIV] HTTPS + password authentication + check certificate (CN = hostname)
 
@@ -143,7 +142,7 @@ chunk_count=$(ls -1 CHUNK_* | grep "$LFILE" | wc -l); cat CHUNK_1_"$LFILE".zip >
 
 ## `Invoke-WebRequest` - large file upload
 
-* Overview:
+* **NOTES**:
   * PowerShell cmdlet
     * aliases:
       * `iwr`
@@ -158,8 +157,7 @@ chunk_count=$(ls -1 CHUNK_* | grep "$LFILE" | wc -l); cat CHUNK_1_"$LFILE".zip >
     * using `Credentials` parameter results with errors, when uploading larger files, as observed during testing
       * workaround - manually add HTTP `Authorization` request header
   * slow (compared to `System.Net.WebClient`)
-
-**NOTE**: adjust values to target environment, as required (e.g. file chunk size)
+  * adjust values to target environment, as required (e.g. file chunk size)
 
 ### [HIGH PRIV] HTTPS + password authentication + check certificate (CN = hostname)
 
@@ -277,7 +275,7 @@ chunk_count=$(ls -1 CHUNK_* | grep "$LFILE" | wc -l); cat CHUNK_1_"$LFILE".zip >
 
 ## `System.Net.WebClient.UploadFile` - large file upload
 
-* Overview:
+* **NOTES**:
   * .NET class method
   * for X.509 certificate validation to work, its `Common Name` field must contain one of the following:
     * a locally DNS-resolvable hostname/FQDN
@@ -286,8 +284,7 @@ chunk_count=$(ls -1 CHUNK_* | grep "$LFILE" | wc -l); cat CHUNK_1_"$LFILE".zip >
       * **NOTE**: no real advantage is gained, since the client still must be executed with elevated privileges (i.e. only avoids writing to `hosts` file)
   * works good/reliable
   * very fast (compared to `Invoke-RestMethod` and `Invoke-WebRequest`)
-
-**NOTE**: adjust values to target environment, as required (e.g. file chunk size)
+  * adjust values to target environment, as required (e.g. file chunk size)
 
 ### [HIGH PRIV] HTTPS + password authentication + check certificate (CN = hostname)
 
