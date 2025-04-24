@@ -18,7 +18,7 @@
 
 ## Mozilla Firefox (HTTP; HTTPS)
 
-[https://www.mozilla.org/en-US/firefox/browsers/](https://www.mozilla.org/en-US/firefox/browsers/)
+[https://www.mozilla.org/en-US/firefox/new/](https://www.mozilla.org/en-US/firefox/new/)
 
 TESTED ON: Windows 10 (22H2)
 
