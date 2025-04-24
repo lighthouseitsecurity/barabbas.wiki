@@ -7,7 +7,7 @@
   * [`Invoke-RestMethod` - file upload with CLM](https://github.com/lighthouseitsecurity/barabbas/wiki/UL_-_Win_-_Special_Cases#invoke-restmethod---file-upload-with-clm)
   * [`Invoke-WebRequest` - file upload with CLM](https://github.com/lighthouseitsecurity/barabbas/wiki/UL_-_Win_-_Special_Cases#invoke-webrequest---file-upload-with-clm)
 
-<p align="justify">This chapter documents cases, in which the size of the uploaded file becomes an issue (i.e. it can not be uploaded as a single file; for any reason). The general idea of the solution to this problem, used here, is to split the file into smaller chunks (which can be successfully uploaded). Once all are (successfully) uploaded to the server side, these chunks are reassembled into the original file.</p>
+<p align="justify">This chapter documents cases where the size of the uploaded file becomes an issue (i.e. it can not be uploaded as a single file; for any reason). The general idea of the solution to this problem, used here, is to split the file into smaller chunks (which can be successfully uploaded) and once all are (successfully) uploaded to the server side, reassemble them into the original file.</p>
 
 ## `Invoke-RestMethod` - large file upload
 
