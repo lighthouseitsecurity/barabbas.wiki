@@ -557,6 +557,7 @@ TESTED ON: Windows 10 (22H2); Windows Server 2022 (21H2)
   * COM object
     * utilises WinINet
   * using base64 encoding to avoid various complications with file transfer (not further analyzed)
+    * target web server must host base64-encoded version of target file (with `.b64` appended to filename)
   * using `certutil.exe` over PowerShell for base64 decoding to avoid performance issues with decoding (larger files)
     * for a pure PowerShell solution replace the `certutil.exe` command with `[System.Convert]::FromBase64String((Get-Content $tmp)) | Set-Content -Encoding Byte $RFILE;`
   * HTTPS working with self-signed X.509 certificate
@@ -600,7 +601,6 @@ $tmp="${RFILE}.b64"; $dl=(New-Object -ComObject Msxml2.XMLHTTP); $dl.open("GET",
 ```
 
 **NOTE**: if using HTTPS, replace `http` with `https`
-  * target web server must host base64-encoded version of target file (with `.b64` appended to filename)
 
 **5. [CLIENT] wait for file to finish downloading**
 
