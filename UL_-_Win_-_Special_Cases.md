@@ -15,7 +15,7 @@
     </ul>
     <li>the client can not be used due to the implemented security policy (e.g. access to PowerShell functionality restricted by Constrained Language Mode (CLM))</li>
     <ul>
-      <li>solution: use only types allowed by CLM</li>
+      <li>solution: use only functionality allowed by CLM</li>
     </ul>
   </ul>
 </p>
