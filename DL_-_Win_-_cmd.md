@@ -451,6 +451,8 @@ certutil.exe -hashfile %CD%\%RFILE% MD5
 
 ## `hh.exe` (HTTP)
 
+[https://learn.microsoft.com/en-us/previous-versions/windows/desktop/htmlhelp/about-the-html-help-executable-program](https://learn.microsoft.com/en-us/previous-versions/windows/desktop/htmlhelp/about-the-html-help-executable-program)
+
 TESTED ON: Windows 10 (22H2); Windows Server 2022 (21H2)
 
 **NOTE**: HTTPS does not seem to work (unrelated to validity of X.509 certificate; not further analyzed)
@@ -615,9 +617,7 @@ certutil.exe -hashfile %CD%\%RFILE% MD5
 
 ## `ldifde.exe` (HTTP)
 
-[https://krypted.com/active-directory/export-ad-objects-into-ldif-on-windows-server/](https://krypted.com/active-directory/export-ad-objects-into-ldif-on-windows-server/)
-
-[https://adamtheautomator.com/csvde/](https://adamtheautomator.com/csvde/)
+[https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-server-2012-R2-and-2012/cc731033(v=ws.11)](https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-server-2012-R2-and-2012/cc731033\(v=ws.11\))
 
 TESTED ON: Windows Server 2022 (21H2; AD Domain Services role)
 
@@ -735,6 +735,8 @@ type ADExport.ldf | findstr.exe /c:"thumbnailPhoto"
 </p>
 
 ## `ms-appinstaller` protocol (HTTP; HTTPS)
+
+[https://learn.microsoft.com/en-us/windows/msix/app-installer/installing-windows10-apps-web#protocol-activation-scheme](https://learn.microsoft.com/en-us/windows/msix/app-installer/installing-windows10-apps-web#protocol-activation-scheme)
 
 TESTED ON: Windows 10 (22H2)
 
