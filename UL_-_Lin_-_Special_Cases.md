@@ -4,6 +4,14 @@
   * [`curl` - large file upload](https://github.com/lighthouseitsecurity/barabbas/wiki/UL_-_Lin_-_Special_Cases#curl---large-file-upload)
   * [`wget` - large file upload](https://github.com/lighthouseitsecurity/barabbas/wiki/UL_-_Lin_-_Special_Cases#wget---large-file-upload)
 
+This chapter covers cases where previously documented methods will not work. The following are typical scenarios:
+<ul>
+  <li>the size of the uploaded file becomes an issue (i.e. it can not be uploaded as a single file; for any reason, e.g. client binary process RAM limitations)</li>
+  <ul>
+    <li>solution: split the file into smaller chunks (which can be successfully uploaded) and once all are (successfully) uploaded to the server side, reassemble them into the original file</li>
+  </ul>
+</ul>
+
 ## `curl` - large file upload
 
 * Overview:
