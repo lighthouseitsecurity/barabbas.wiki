@@ -102,7 +102,7 @@ certutil.exe -hashfile %CD%\%LFILE% MD5
 
 ## `curl.exe` (HTTP; HTTPS)
 
-[https://learn.microsoft.com/en-us/virtualization/community/team-blog/2017/20171219-tar-and-curl-come-to-windows](https://learn.microsoft.com/en-us/virtualization/community/team-blog/2017/20171219-tar-and-curl-come-to-windows)
+[https://ss64.com/nt/curl.html](https://ss64.com/nt/curl.html)
 
 TESTED ON: Windows 10 (22H2); Windows Server 2022 (21H2)
 
