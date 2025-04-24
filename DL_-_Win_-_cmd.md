@@ -793,6 +793,12 @@ TESTED ON: Windows 10 (22H2); Windows Server 2022 (21H2)
 
 ### (with Edge GUI popup - HTTP/HTTPS)
 
+**NOTES**:
+  * Edge will popup and download the file
+    * file will be downloaded to Edge's download directory
+  * to avoid SmartScreen triggering, user harmless file extension (e.g. `.txt`, `.zip`; not further tested)
+  * HTTPS working with self-signed X.509 certificate (accept it when Edge pops up)
+
 **1. [CLIENT] open cmd session**
 
 *(open command prompt)*
@@ -818,12 +824,7 @@ set RFILE=testfile_200MB
 certutil.exe -hashfile %CD%\%RFILE% MD5
 ```
 
-**NOTES**:
-  * if using HTTPS, replace `http` with `https`
-  * Edge will popup and download the file
-    * file will be downloaded to Edge's download directory
-  * to avoid SmartScreen triggering, user harmless file extension (e.g. `.txt`, `.zip`; not further tested)
-  * HTTPS working with self-signed X.509 certificate (accept it when Edge pops up)
+**NOTE**: if using HTTPS, replace `http` with `https`
 
 <p align="center">
   <kbd>
@@ -838,6 +839,16 @@ certutil.exe -hashfile %CD%\%RFILE% MD5
 </p>
 
 ### (without Edge GUI - HTTP/HTTPS)
+
+**NOTES**:
+  * Edge will silently download the file
+    * no Edge GUI popup window
+    * file will be downloaded to current directory
+  * HTTPS working with self-signed X.509 certificate
+    * install certificate in certificate store, under *Current User ➔ Trusted Root Certification Authorities*
+    * its `Common Name` field must contain, either:
+      * DNS resolvable hostname
+      * IP address of web server
 
 **1. [SERVER] base64-encode target file**
 
@@ -878,16 +889,6 @@ set RFILE=testfile_10MB
 certutil.exe -decode %CD%\%RFILE%.b64.html %CD%\%RFILE%
 del %CD%\%RFILE%.b64.html && certutil.exe -hashfile %CD%\%RFILE% MD5
 ```
-
-**NOTES**:
-  * Edge will silently download the file
-    * no Edge GUI popup window
-    * file will be downloaded to current directory
-  * HTTPS working with self-signed X.509 certificate
-    * install certificate in certificate store, under *Current User ➔ Trusted Root Certification Authorities*
-    * its `Common Name` field must contain, either:
-      * DNS resolvable hostname
-      * IP address of web server
 
 <p align="center">
   <kbd>
