@@ -97,7 +97,7 @@ TESTED ON: Windows 10 (22H2)
 
 **NOTES**:
   * HTTPS working with self-signed X.509 certificate
-    * install certificate in certificate store, under *Current User -> Trusted Root Certification Authorities*
+    * install certificate in certificate store, under *Current User ➔ Trusted Root Certification Authorities*
     * its `Common Name` field must contain, either:
       * DNS resolvable hostname
       * IP address of web server
@@ -281,7 +281,7 @@ TESTED ON: Windows 10 (22H2); Windows Server 2022 (21H2)
     * VBScript
     * etc (not further analyzed)
   * HTTPS working with self-signed X.509 certificate
-    * install certificate in certificate store, under *Current User -> Trusted Root Certification Authorities*
+    * install certificate in certificate store, under *Current User ➔ Trusted Root Certification Authorities*
     * its `Common Name` field must contain, either:
       * DNS resolvable hostname
       * IP address of web server
@@ -408,7 +408,7 @@ certutil.exe -hashfile %CD%\%RFILE% MD5
 TESTED ON: Windows 10 (22H2); Windows Server 2022 (21H2)
 
 **NOTE**: HTTPS working with self-signed X.509 certificate
-  * install certificate in certificate store, under *Current User -> Trusted Root Certification Authorities*
+  * install certificate in certificate store, under *Current User ➔ Trusted Root Certification Authorities*
   * its `Common Name` field must contain, either:
     * DNS resolvable hostname
     * IP address of web server
@@ -884,7 +884,7 @@ del %CD%\%RFILE%.b64.html && certutil.exe -hashfile %CD%\%RFILE% MD5
     * no Edge GUI popup window
     * file will be downloaded to current directory
   * HTTPS working with self-signed X.509 certificate
-    * install certificate in certificate store, under *Current User -> Trusted Root Certification Authorities*
+    * install certificate in certificate store, under *Current User ➔ Trusted Root Certification Authorities*
     * its `Common Name` field must contain, either:
       * DNS resolvable hostname
       * IP address of web server
@@ -1033,7 +1033,7 @@ TESTED ON: Windows 10 (22H2); Windows Server 2022 (21H2)
   * Windows Defender Antivirus' Real-time protection may block the download
     * if so, disable it
   * HTTPS working with self-signed X.509 certificate
-    * install certificate in certificate store, under *Current User -> Trusted Root Certification Authorities*
+    * install certificate in certificate store, under *Current User ➔ Trusted Root Certification Authorities*
     * its `Common Name` field must contain, either:
       * DNS resolvable hostname
       * IP address of web server
