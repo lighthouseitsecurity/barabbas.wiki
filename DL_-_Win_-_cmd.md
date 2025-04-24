@@ -218,6 +218,10 @@ icacls.exe %CD% /grant %USERNAME%:(OI)(CI)(DE,DC)
 
 TESTED ON: Windows 10 (22H2)
 
+**NOTES**:
+  * downloaded file saved in `%LOCALAPPDATA%\Microsoft\Windows\INetCache\IE\<RANDOM-8-CHAR-DIRECTORY>`
+  * HTTPS NOT working with self-signed X.509 certificate (importing to certificate store not working; not further analyzed)
+
 ### (HTTP/HTTPS)
 
 **1. [CLIENT] open cmd session**
@@ -252,10 +256,6 @@ set /p FNP=<fnp.txt && del fnp.txt
 move %FNP% %CD%\%RFILE%
 certutil.exe -hashfile %CD%\%RFILE% MD5
 ```
-
-**NOTES**:
-  * downloaded file saved in `%LOCALAPPDATA%\Microsoft\Windows\INetCache\IE\<RANDOM-8-CHAR-DIRECTORY>`
-  * HTTPS NOT working with self-signed X.509 certificate (importing to certificate store not working; not further analyzed)
 
 <p align="center">
   <kbd>
