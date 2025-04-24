@@ -75,6 +75,8 @@ export LFILE=testfile_200MB; cat $PWD/${LFILE}.b64 | base64 -d > $PWD/$LFILE; rm
 
 TESTED ON: Kali 2023.2
 
+**NOTE**: `-k` disables X.509 certificate validation
+
 ### (`HTTP PUT` - HTTP)
 
 **1. [CLIENT] open terminal session**
