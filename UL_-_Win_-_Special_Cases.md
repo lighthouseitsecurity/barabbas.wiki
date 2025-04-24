@@ -7,18 +7,18 @@
   * [`Invoke-RestMethod` - file upload with CLM](https://github.com/lighthouseitsecurity/barabbas/wiki/UL_-_Win_-_Special_Cases#invoke-restmethod---file-upload-with-clm)
   * [`Invoke-WebRequest` - file upload with CLM](https://github.com/lighthouseitsecurity/barabbas/wiki/UL_-_Win_-_Special_Cases#invoke-webrequest---file-upload-with-clm)
 
-<p align="justify">This chapter covers cases where previously documented methods will not work. The following are typical scenarios:
+This chapter covers cases where previously documented methods will not work. The following are typical scenarios:
+<ul>
+  <li>the size of the uploaded file becomes an issue (i.e. it can not be uploaded as a single file; for any reason, e.g. PowerShell process RAM limitations)</li>
   <ul>
-    <li>the size of the uploaded file becomes an issue (i.e. it can not be uploaded as a single file; for any reason, e.g. PowerShell process RAM limitations)</li>
-    <ul>
-      <li>solution: split the file into smaller chunks (which can be successfully uploaded) and once all are (successfully) uploaded to the server side, reassemble them into the original file</li>
-    </ul>
-    <li>the client can not be used due to the implemented security policy (e.g. access to PowerShell functionality restricted by Constrained Language Mode (CLM))</li>
-    <ul>
-      <li>solution: use only functionality allowed by CLM</li>
-    </ul>
+    <li>solution: split the file into smaller chunks (which can be successfully uploaded) and once all are (successfully) uploaded to the server side, reassemble them into the original file</li>
   </ul>
-</p>
+  <li>the client can not be used due to the implemented security policy (e.g. access to PowerShell functionality restricted by Constrained Language Mode (CLM))</li>
+  <ul>
+    <li>solution: use only functionality allowed by CLM</li>
+  </ul>
+</ul>
+
 
 ## `Invoke-RestMethod` - large file upload
 
