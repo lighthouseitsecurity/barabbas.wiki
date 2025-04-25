@@ -24,6 +24,15 @@ Currently supported donation options:
 
 * Monero [XMR] - `87PysRc7BvfVnoByWL9mBb8yLRJD76AEX8U85hjwqPzXgH8B6KMVGVfVH8LCJrwdkPMTPgZ2Ys48RUWqELHMwkt9RyE2jdy`
 
+<p align="center">
+  <kbd>
+    <picture>
+      <source media="" srcset="https://raw.githubusercontent.com/wiki/lighthouseitsecurity/barabbas/images/qr/qr_barabbas_clients.png">
+      <img src="https://raw.githubusercontent.com/wiki/lighthouseitsecurity/barabbas/images/qr/qr_barabbas_clients.png">
+    </picture>
+  </kbd>
+</p>
+
 <p align="justify">Received donations will also result with more frequent content updates.</p>
 
 Thanks!
