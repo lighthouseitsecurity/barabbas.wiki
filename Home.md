@@ -28,7 +28,7 @@ Currently supported donation options:
   <kbd>
     <picture>
       <source media="" srcset="https://raw.githubusercontent.com/wiki/lighthouseitsecurity/barabbas/images/qr/qr_barabbas_clients.png">
-      <img src="https://raw.githubusercontent.com/wiki/lighthouseitsecurity/barabbas/images/qr/qr_barabbas_clients.png">
+      <img src="https://raw.githubusercontent.com/wiki/lighthouseitsecurity/barabbas/images/qr/qr_barabbas_clients.png" height="250px" width="250px">
     </picture>
   </kbd>
 </p>
