@@ -15,24 +15,3 @@ This Wiki covers the following topics:
     * when possible:
       * additional HTTP file download/upload techniques will be added
       * the tool will be updated, if required
-
-## Donations
-
-<p align="justify">The content available on this page is free of charge. In case you found any information documented here helpful and/or learned something new and/or it saved time or you just want to support this initiative, please consider donating.</p>
-
-Currently supported donation options:
-
-* Monero [XMR] - `87PysRc7BvfVnoByWL9mBb8yLRJD76AEX8U85hjwqPzXgH8B6KMVGVfVH8LCJrwdkPMTPgZ2Ys48RUWqELHMwkt9RyE2jdy`
-
-<p align="center">
-  <kbd>
-    <picture>
-      <source media="" srcset="https://raw.githubusercontent.com/wiki/lighthouseitsecurity/barabbas/images/qr/qr_barabbas_clients.png">
-      <img src="https://raw.githubusercontent.com/wiki/lighthouseitsecurity/barabbas/images/qr/qr_barabbas_clients.png" height="250px" width="250px">
-    </picture>
-  </kbd>
-</p>
-
-<p align="justify">Received donations will also result with more frequent content updates.</p>
-
-Thanks!
