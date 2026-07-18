@@ -1,13 +1,15 @@
 # File Upload ➔ Windows ➔ PowerShell
 
 **OVERVIEW**:
-  * [`Invoke-RestMethod`](https://github.com/lighthouseitsecurity/barabbas/wiki/UL_-_Win_-_PowerShell#invoke-restmethod-http-https) (HTTP; HTTPS)
-  * [`Invoke-WebRequest`](https://github.com/lighthouseitsecurity/barabbas/wiki/UL_-_Win_-_PowerShell#invoke-webrequest-http-https) (HTTP; HTTPS)
-  * [`Msxml2.ServerXMLHTTP`](https://github.com/lighthouseitsecurity/barabbas/wiki/UL_-_Win_-_PowerShell#msxml2serverxmlhttp-http-https) (HTTP; HTTPS)
-  * [`Msxml2.XMLHTTP`](https://github.com/lighthouseitsecurity/barabbas/wiki/UL_-_Win_-_PowerShell#msxml2xmlhttp-http-https) (HTTP; HTTPS)
-  * [`Start-BitsTransfer`](https://github.com/lighthouseitsecurity/barabbas/wiki/UL_-_Win_-_PowerShell#start-bitstransfer-http-https) (HTTP; HTTPS)
-  * [`System.Net.WebClient.UploadFile`](https://github.com/lighthouseitsecurity/barabbas/wiki/UL_-_Win_-_PowerShell#systemnetwebclientuploadfile-http-https) (HTTP; HTTPS)
-  * [`WinHttp.WinHttpRequest.5.1`](https://github.com/lighthouseitsecurity/barabbas/wiki/UL_-_Win_-_PowerShell#winhttpwinhttprequest51-http-https) (HTTP; HTTPS)
+| Name | HTTP | HTTPS | Self-Signed X.509 | Max file size |
+| :--- | :---: | :---: | :---: | :--- |
+| [`Invoke-RestMethod`](https://github.com/lighthouseitsecurity/barabbas/wiki/UL_-_Win_-_PowerShell#invoke-restmethod-http-https) | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | **1 MB** |
+| [`Invoke-WebRequest`](https://github.com/lighthouseitsecurity/barabbas/wiki/UL_-_Win_-_PowerShell#invoke-webrequest-http-https) | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | **1 MB** |
+| [`Msxml2.ServerXMLHTTP`](https://github.com/lighthouseitsecurity/barabbas/wiki/UL_-_Win_-_PowerShell#msxml2serverxmlhttp-http-https) | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | **1 MB** |
+| [`Msxml2.XMLHTTP`](https://github.com/lighthouseitsecurity/barabbas/wiki/UL_-_Win_-_PowerShell#msxml2xmlhttp-http-https) | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | **1 MB** |
+| [`Start-BitsTransfer`](https://github.com/lighthouseitsecurity/barabbas/wiki/UL_-_Win_-_PowerShell#start-bitstransfer-http-https) | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | **200 MB** |
+| [`System.Net.WebClient.UploadFile`](https://github.com/lighthouseitsecurity/barabbas/wiki/UL_-_Win_-_PowerShell#systemnetwebclientuploadfile-http-https) | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | **200 MB** |
+| [`WinHttp.WinHttpRequest.5.1`](https://github.com/lighthouseitsecurity/barabbas/wiki/UL_-_Win_-_PowerShell#winhttpwinhttprequest51-http-https) | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | **1 MB** |
 
 **(identify supported options - Windows - file upload - PowerShell)**
 
