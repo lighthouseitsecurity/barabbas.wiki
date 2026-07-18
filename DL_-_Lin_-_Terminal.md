@@ -1,15 +1,17 @@
 # File Download ➔ Linux ➔ Terminal
 
 **OVERVIEW**:
-  * [`bash`](https://github.com/lighthouseitsecurity/barabbas/wiki/DL_-_Lin_-_Terminal#bash-http) (HTTP)
-  * [`curl`](https://github.com/lighthouseitsecurity/barabbas/wiki/DL_-_Lin_-_Terminal#curl-http-https) (HTTP; HTTPS)
-  * [`lwp-download`](https://github.com/lighthouseitsecurity/barabbas/wiki/DL_-_Lin_-_Terminal#lwp-download-http) (HTTP)
-  * [`nc`/`nc.traditional`](https://github.com/lighthouseitsecurity/barabbas/wiki/DL_-_Lin_-_Terminal#ncnctraditional-http) (HTTP)
-  * [`nmap`](https://github.com/lighthouseitsecurity/barabbas/wiki/DL_-_Lin_-_Terminal#nmap-httphttps) (HTTP/HTTPS)
-  * [`openssl`](https://github.com/lighthouseitsecurity/barabbas/wiki/DL_-_Lin_-_Terminal#openssl-https) (HTTPS)
-  * [`pip`](https://github.com/lighthouseitsecurity/barabbas/wiki/DL_-_Lin_-_Terminal#pip-http) (HTTP)
-  * [`telnet`](https://github.com/lighthouseitsecurity/barabbas/wiki/DL_-_Lin_-_Terminal#telnet-http) (HTTP)
-  * [`wget`](https://github.com/lighthouseitsecurity/barabbas/wiki/DL_-_Lin_-_Terminal#wget-http-https) (HTTP; HTTPS)
+| Name | HTTP | HTTPS | Self-Signed X.509 | Max file size |
+| :--- | :---: | :---: | :---: | :--- |
+| [`bash`](https://github.com/lighthouseitsecurity/barabbas/wiki/DL_-_Lin_-_Terminal#bash-http) | :heavy_check_mark: | :x: | N/A | **200 MB** |
+| [`curl`](https://github.com/lighthouseitsecurity/barabbas/wiki/DL_-_Lin_-_Terminal#curl-http-https) | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | **200 MB** |
+| [`lwp-download`](https://github.com/lighthouseitsecurity/barabbas/wiki/DL_-_Lin_-_Terminal#lwp-download-http) | :heavy_check_mark: | :x: | N/A | **200 MB** |
+| [`nc`/`nc.traditional`](https://github.com/lighthouseitsecurity/barabbas/wiki/DL_-_Lin_-_Terminal#ncnctraditional-http) | :heavy_check_mark: | :x: | N/A | **200 MB** |
+| [`nmap`](https://github.com/lighthouseitsecurity/barabbas/wiki/DL_-_Lin_-_Terminal#nmap-httphttps) | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | **1 MB** |
+| [`openssl`](https://github.com/lighthouseitsecurity/barabbas/wiki/DL_-_Lin_-_Terminal#openssl-https) | :x: | :heavy_check_mark: | :heavy_check_mark: | **200 MB** |
+| [`pip`](https://github.com/lighthouseitsecurity/barabbas/wiki/DL_-_Lin_-_Terminal#pip-http) | :heavy_check_mark: | :x: | N/A | **200 MB** |
+| [`telnet`](https://github.com/lighthouseitsecurity/barabbas/wiki/DL_-_Lin_-_Terminal#telnet-http) | :heavy_check_mark: | :x: | N/A | **200 MB** |
+| [`wget`](https://github.com/lighthouseitsecurity/barabbas/wiki/DL_-_Lin_-_Terminal#wget-http-https) | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | **200 MB** |
 
 **(identify supported options - Linux - file download - terminal)**
 ```
