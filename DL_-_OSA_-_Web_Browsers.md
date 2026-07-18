@@ -1,9 +1,11 @@
 # File Download ➔ OS Agnostic ➔ Web Browsers
 
 **OVERVIEW**:
-  * [Mozilla Firefox](https://github.com/lighthouseitsecurity/barabbas/wiki/DL_-_OSA_-_Web_Browsers#mozilla-firefox-http-https) (HTTP; HTTPS)
-  * [Google Chrome](https://github.com/lighthouseitsecurity/barabbas/wiki/DL_-_OSA_-_Web_Browsers#google-chrome-http-https) (HTTP; HTTPS)
-  * [Microsoft Edge](https://github.com/lighthouseitsecurity/barabbas/wiki/DL_-_OSA_-_Web_Browsers#microsoft-edge-http-https) (HTTP; HTTPS)
+| Name | HTTP | HTTPS | Self-Signed X.509 | Max file size |
+| :--- | :---: | :---: | :---: | :--- |
+| [Mozilla Firefox](https://github.com/lighthouseitsecurity/barabbas/wiki/DL_-_OSA_-_Web_Browsers#mozilla-firefox-http-https) | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | **200 MB** |
+| [Google Chrome](https://github.com/lighthouseitsecurity/barabbas/wiki/DL_-_OSA_-_Web_Browsers#google-chrome-http-https) | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | **200 MB** |
+| [Microsoft Edge](https://github.com/lighthouseitsecurity/barabbas/wiki/DL_-_OSA_-_Web_Browsers#microsoft-edge-http-https) | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | **200 MB** |
 
 **NOTES**:
 * documented this chapter for the sake of coverage and consistency
