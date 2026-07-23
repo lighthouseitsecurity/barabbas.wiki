@@ -18,7 +18,7 @@ In addition, to any of them, it is possible to further specify:
 * the IP address(es) of allowed clients (```-a <CLIENT_IP_ADDR_1>,<CLIENT_IP_ADDR_2>,...,<CLIENT_IP_ADDR_N>```)
   * default: allows connection from any IP address
 
-All commands require modifying variable values, marked with angle brackets (e.g. ```-p <PORT>``` ➔ ```-p 80```).
+All command line switches require modifying their respective values, marked with angle brackets (e.g. ```-p <PORT>``` ➔ ```-p 80```).
 
 ## HTTPS; authentication
 
