@@ -11,9 +11,9 @@
 
 MD5 checksums of used test files:
 * `76b4060a4313558ddc665a52b66d47d1  testfile_10KB`
-* `97d28265d74c44079eca823879d019de  testfile_10MB`
-* `7a2dfdb1ff3a84602c3ad3d2bc9503af  testfile_1MB`
 * `c19788a91c0af6d403e04da76702d274  testfile_200KB`
+* `7a2dfdb1ff3a84602c3ad3d2bc9503af  testfile_1MB`
+* `97d28265d74c44079eca823879d019de  testfile_10MB`
 * `d3f7cd6ccbc23d56e3b47dbf807b439b  testfile_200MB`
 
 <br>
