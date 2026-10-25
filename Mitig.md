@@ -40,7 +40,7 @@ These countermeasures can be applied <i>at various abstraction layers</i> within
       * monitor user behavior
   * perform external network infrastructure penetration tests, on a regular (periodic) basis
 
-<br>
+## References
 
 [1] [https://en.wikipedia.org/wiki/Principle_of_least_privilege](https://en.wikipedia.org/wiki/Principle_of_least_privilege)
 
