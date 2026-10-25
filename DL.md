@@ -2,8 +2,8 @@
 
 **OVERVIEW**:
 * [Windows](https://github.com/lighthouseitsecurity/barabbas/wiki/DL__Win)
-* [Linux](https://github.com/lighthouseitsecurity/barabbas/wiki/DL_-_Linux_OS)
-* [OS Agnostic](https://github.com/lighthouseitsecurity/barabbas/wiki/DL_-_OS_Agnostic)
+* [Linux](https://github.com/lighthouseitsecurity/barabbas/wiki/DL__Lin)
+* [OS Agnostic](https://github.com/lighthouseitsecurity/barabbas/wiki/DL__OS_agn)
 
 <p align="justify">This chapter documents all clients, tested for file download (SERVER ➔ CLIENT) via HTTP. These fall under <i>Ingress Tool Transfer</i>, as categorized by MITRE ATT&CK [1].</p>
 
