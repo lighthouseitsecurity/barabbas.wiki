@@ -1,10 +1,8 @@
-# File Download ➔ Windows ➔ cmd
-
 **OVERVIEW**:
 | Name | HTTP | HTTPS | Self-Signed X.509 | Max file size |
 | :--- | :---: | :---: | :---: | :--- |
 | [`certoc.exe`](https://github.com/lighthouseitsecurity/barabbas/wiki/DL_-_Win_-_cmd#certocexe-http-https) | :heavy_check_mark: | :heavy_check_mark: | :x: | **10 KB** |
-| [`certutil.exe`](https://github.com/lighthouseitsecurity/barabbas/wiki/DL_-_Win_-_cmd/_edit#certutilexe-http-https) | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | **10 MB** |
+| [`certutil.exe`](https://github.com/lighthouseitsecurity/barabbas/wiki/DL_-_Win_-_cmd#certutilexe-http-https) | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | **10 MB** |
 | [`cmdl32.exe`](https://github.com/lighthouseitsecurity/barabbas/wiki/DL_-_Win_-_cmd#cmdl32exe-http-https) | :heavy_check_mark: | :heavy_check_mark: | :x: | **200 MB** |
 | [`ConfigSecurityPolicy.exe`](https://github.com/lighthouseitsecurity/barabbas/wiki/DL_-_Win_-_cmd#configsecuritypolicyexe-http-https) | :heavy_check_mark: | :heavy_check_mark: | :x: | **200 MB** |
 | [`cscript.exe`](https://github.com/lighthouseitsecurity/barabbas/wiki/DL_-_Win_-_cmd#cscriptexe-http-https) | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | **200 MB** |
