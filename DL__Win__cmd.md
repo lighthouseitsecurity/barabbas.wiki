@@ -3,22 +3,22 @@
 **OVERVIEW**:
 | Name | HTTP | HTTPS | Self-Signed X.509 | Max file size |
 | :--- | :---: | :---: | :---: | :--- |
-| [`certoc.exe`](https://github.com/lighthouseitsecurity/barabbas/wiki/DL_-_Win_-_cmd#certocexe-http-https) | :heavy_check_mark: | :heavy_check_mark: | :x: | **10 KB** |
-| [`certutil.exe`](https://github.com/lighthouseitsecurity/barabbas/wiki/DL_-_Win_-_cmd#certutilexe-http-https) | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | **10 MB** |
-| [`cmdl32.exe`](https://github.com/lighthouseitsecurity/barabbas/wiki/DL_-_Win_-_cmd#cmdl32exe-http-https) | :heavy_check_mark: | :heavy_check_mark: | :x: | **200 MB** |
-| [`ConfigSecurityPolicy.exe`](https://github.com/lighthouseitsecurity/barabbas/wiki/DL_-_Win_-_cmd#configsecuritypolicyexe-http-https) | :heavy_check_mark: | :heavy_check_mark: | :x: | **200 MB** |
-| [`cscript.exe`](https://github.com/lighthouseitsecurity/barabbas/wiki/DL_-_Win_-_cmd#cscriptexe-http-https) | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | **200 MB** |
-| [`curl.exe`](https://github.com/lighthouseitsecurity/barabbas/wiki/DL_-_Win_-_cmd#curlexe-http-https) | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | **200 MB** |
-| [`hh.exe`](https://github.com/lighthouseitsecurity/barabbas/wiki/DL_-_Win_-_cmd#hhexe-http) | :heavy_check_mark: | :x: | N/A | **200 MB** |
-| [`IMEWDBLD.EXE`](https://github.com/lighthouseitsecurity/barabbas/wiki/DL_-_Win_-_cmd#imewdbldexe-http) | :heavy_check_mark: | :x: | N/A | **200 MB** |
-| [`InstallUtil.exe`](https://github.com/lighthouseitsecurity/barabbas/wiki/DL_-_Win_-_cmd#installutilexe-http) | :heavy_check_mark: | :x: | N/A | **200 MB** |
-| [`ldifde.exe`](https://github.com/lighthouseitsecurity/barabbas/wiki/DL_-_Win_-_cmd#ldifdeexe-http) | :heavy_check_mark: | :x: | N/A | **200 MB** |
-| [`ms-appinstaller` protocol](https://github.com/lighthouseitsecurity/barabbas/wiki/DL_-_Win_-_cmd#ms-appinstaller-protocol-http-https) | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | **10 KB** |
-| [`msedge.exe`](https://github.com/lighthouseitsecurity/barabbas/wiki/DL_-_Win_-_cmd#msedgeexe-http-https) | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | **200 MB** |
-| [`mshta.exe`](https://github.com/lighthouseitsecurity/barabbas/wiki/DL_-_Win_-_cmd#mshtaexe-http-https) | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | **200 MB** |
-| [`PresentationHost.exe`](https://github.com/lighthouseitsecurity/barabbas/wiki/DL_-_Win_-_cmd#presentationhostexe-http-https) | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | **200 MB** |
-| [`regsvr32.exe`](https://github.com/lighthouseitsecurity/barabbas/wiki/DL_-_Win_-_cmd#regsvr32exe-http-https) | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | **200 MB** |
-| [`xwizard.exe`](https://github.com/lighthouseitsecurity/barabbas/wiki/DL_-_Win_-_cmd#xwizardexe-http-https) | :heavy_check_mark: | :heavy_check_mark: | :x: | **200 MB** |
+| [`certoc.exe`](https://github.com/lighthouseitsecurity/barabbas/wiki/DL__Win__cmd#certocexe-http-https) | :heavy_check_mark: | :heavy_check_mark: | :x: | **10 KB** |
+| [`certutil.exe`](https://github.com/lighthouseitsecurity/barabbas/wiki/DL__Win__cmd#certutilexe-http-https) | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | **10 MB** |
+| [`cmdl32.exe`](https://github.com/lighthouseitsecurity/barabbas/wiki/DL__Win__cmd#cmdl32exe-http-https) | :heavy_check_mark: | :heavy_check_mark: | :x: | **200 MB** |
+| [`ConfigSecurityPolicy.exe`](https://github.com/lighthouseitsecurity/barabbas/wiki/DL__Win__cmd#configsecuritypolicyexe-http-https) | :heavy_check_mark: | :heavy_check_mark: | :x: | **200 MB** |
+| [`cscript.exe`](https://github.com/lighthouseitsecurity/barabbas/wiki/DL__Win__cmd#cscriptexe-http-https) | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | **200 MB** |
+| [`curl.exe`](https://github.com/lighthouseitsecurity/barabbas/wiki/DL__Win__cmd#curlexe-http-https) | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | **200 MB** |
+| [`hh.exe`](https://github.com/lighthouseitsecurity/barabbas/wiki/DL__Win__cmd#hhexe-http) | :heavy_check_mark: | :x: | N/A | **200 MB** |
+| [`IMEWDBLD.EXE`](https://github.com/lighthouseitsecurity/barabbas/wiki/DL__Win__cmd#imewdbldexe-http) | :heavy_check_mark: | :x: | N/A | **200 MB** |
+| [`InstallUtil.exe`](https://github.com/lighthouseitsecurity/barabbas/wiki/DL__Win__cmd#installutilexe-http) | :heavy_check_mark: | :x: | N/A | **200 MB** |
+| [`ldifde.exe`](https://github.com/lighthouseitsecurity/barabbas/wiki/DL__Win__cmd#ldifdeexe-http) | :heavy_check_mark: | :x: | N/A | **200 MB** |
+| [`ms-appinstaller` protocol](https://github.com/lighthouseitsecurity/barabbas/wiki/DL__Win__cmd#ms-appinstaller-protocol-http-https) | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | **10 KB** |
+| [`msedge.exe`](https://github.com/lighthouseitsecurity/barabbas/wiki/DL__Win__cmd#msedgeexe-http-https) | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | **200 MB** |
+| [`mshta.exe`](https://github.com/lighthouseitsecurity/barabbas/wiki/DL__Win__cmd#mshtaexe-http-https) | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | **200 MB** |
+| [`PresentationHost.exe`](https://github.com/lighthouseitsecurity/barabbas/wiki/DL__Win__cmd#presentationhostexe-http-https) | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | **200 MB** |
+| [`regsvr32.exe`](https://github.com/lighthouseitsecurity/barabbas/wiki/DL__Win__cmd#regsvr32exe-http-https) | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | **200 MB** |
+| [`xwizard.exe`](https://github.com/lighthouseitsecurity/barabbas/wiki/DL__Win__cmd#xwizardexe-http-https) | :heavy_check_mark: | :heavy_check_mark: | :x: | **200 MB** |
 
 **(identify supported options - Windows - file download - cmd)**
 
