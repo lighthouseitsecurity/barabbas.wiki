@@ -3,13 +3,13 @@
 **OVERVIEW**:
 | Name | HTTP | HTTPS | Self-Signed X.509 | Max file size |
 | :--- | :---: | :---: | :---: | :--- |
-| [`bash`](https://github.com/lighthouseitsecurity/barabbas/wiki/UL_-_Lin_-_Terminal#bash-http) | :heavy_check_mark: | :x: | N/A | **200 MB** |
-| [`curl`](https://github.com/lighthouseitsecurity/barabbas/wiki/UL_-_Lin_-_Terminal#curl-http-https) | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | **200 MB** |
-| [`nc`/`nc.traditional`](https://github.com/lighthouseitsecurity/barabbas/wiki/UL_-_Lin_-_Terminal#ncnctraditional-http) | :heavy_check_mark: | :x: | N/A | **200 MB** |
-| [`nmap`](https://github.com/lighthouseitsecurity/barabbas/wiki/UL_-_Lin_-_Terminal#nmap-httphttps) | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | **200 MB** |
-| [`openssl`](https://github.com/lighthouseitsecurity/barabbas/wiki/UL_-_Lin_-_Terminal#openssl-https) | :x: | :heavy_check_mark: | :heavy_check_mark: | **200 MB** |
-| [`telnet`](https://github.com/lighthouseitsecurity/barabbas/wiki/UL_-_Lin_-_Terminal#telnet-http) | :heavy_check_mark: | :x: | N/A | **200 MB** |
-| [`wget`](https://github.com/lighthouseitsecurity/barabbas/wiki/UL_-_Lin_-_Terminal#wget-http-https) | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | **200 MB** |
+| [`bash`](https://github.com/lighthouseitsecurity/barabbas/wiki/UL__Lin__term#bash-http) | :heavy_check_mark: | :x: | N/A | **200 MB** |
+| [`curl`](https://github.com/lighthouseitsecurity/barabbas/wiki/UL__Lin__term#curl-http-https) | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | **200 MB** |
+| [`nc`/`nc.traditional`](https://github.com/lighthouseitsecurity/barabbas/wiki/UL__Lin__term#ncnctraditional-http) | :heavy_check_mark: | :x: | N/A | **200 MB** |
+| [`nmap`](https://github.com/lighthouseitsecurity/barabbas/wiki/UL__Lin__term#nmap-httphttps) | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | **200 MB** |
+| [`openssl`](https://github.com/lighthouseitsecurity/barabbas/wiki/UL__Lin__term#openssl-https) | :x: | :heavy_check_mark: | :heavy_check_mark: | **200 MB** |
+| [`telnet`](https://github.com/lighthouseitsecurity/barabbas/wiki/UL__Lin__term#telnet-http) | :heavy_check_mark: | :x: | N/A | **200 MB** |
+| [`wget`](https://github.com/lighthouseitsecurity/barabbas/wiki/UL__Lin__term#wget-http-https) | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | **200 MB** |
 
 **(identify supported options - Linux - file upload - terminal)**
 
