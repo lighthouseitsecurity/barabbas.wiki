@@ -16,6 +16,6 @@ MD5 checksums of used test files:
 * `97d28265d74c44079eca823879d019de  testfile_10MB`
 * `d3f7cd6ccbc23d56e3b47dbf807b439b  testfile_200MB`
 
-<br>
+## References
 
 [1] [https://attack.mitre.org/techniques/T1105/](https://attack.mitre.org/techniques/T1105/)
