@@ -1,5 +1,3 @@
-# File Download
-
 **OVERVIEW**:
 * [Windows](https://github.com/lighthouseitsecurity/barabbas/wiki/DL_-_Windows_OS#file-download--windows)
 * [Linux](https://github.com/lighthouseitsecurity/barabbas/wiki/DL_-_Linux_OS#file-download--linux)
