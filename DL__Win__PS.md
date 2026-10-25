@@ -3,17 +3,17 @@
 **OVERVIEW**:
 | Name | HTTP | HTTPS | Self-Signed X.509 | Max file size |
 | :--- | :---: | :---: | :---: | :--- |
-| [`InternetExplorer.Application`](https://github.com/lighthouseitsecurity/barabbas/wiki/DL__Win__PowerShell#internetexplorerapplication-http-https) | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | **200 MB** |
-| [`Invoke-RestMethod`](https://github.com/lighthouseitsecurity/barabbas/wiki/DL__Win__PowerShell#invoke-restmethod-http-https) | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | **200 MB** |
-| [`Invoke-WebRequest`](https://github.com/lighthouseitsecurity/barabbas/wiki/DL__Win__PowerShell#invoke-webrequest-http-https) | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | **200 MB** |
-| [`Msxml2.ServerXMLHTTP`](https://github.com/lighthouseitsecurity/barabbas/wiki/DL__Win__PowerShell#msxml2serverxmlhttp-http-https) | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | **200 MB** |
-| [`Msxml2.XMLHTTP`](https://github.com/lighthouseitsecurity/barabbas/wiki/DL__Win__PowerShell#msxml2xmlhttp-http-https) | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | **200 MB** |
-| [`Start-BitsTransfer`](https://github.com/lighthouseitsecurity/barabbas/wiki/DL__Win__PowerShell#start-bitstransfer-http-https) | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | **200 MB** |
-| [`System.Net.WebClient.DownloadFile`](https://github.com/lighthouseitsecurity/barabbas/wiki/DL__Win__PowerShell#systemnetwebclientdownloadfile-http-https) | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | **200 MB** |
-| [`System.Net.WebClient.DownloadString`](https://github.com/lighthouseitsecurity/barabbas/wiki/DL__Win__PowerShell#systemnetwebclientdownloadstring-http-https) | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | **200 MB** |
-| [`System.Net.WebRequest`](https://github.com/lighthouseitsecurity/barabbas/wiki/DL__Win__PowerShell#systemnetwebrequest-http-https) | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | **200 MB** |
-| [`System.Xml.XmlDocument`](https://github.com/lighthouseitsecurity/barabbas/wiki/DL__Win__PowerShell#systemxmlxmldocument-http-https) | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | **200 MB** |
-| [`WinHttp.WinHttpRequest.5.1`](https://github.com/lighthouseitsecurity/barabbas/wiki/DL__Win__PowerShell#winhttpwinhttprequest51-http-https) | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | **200 MB** |
+| [`InternetExplorer.Application`](https://github.com/lighthouseitsecurity/barabbas/wiki/DL__Win__PS#internetexplorerapplication-http-https) | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | **200 MB** |
+| [`Invoke-RestMethod`](https://github.com/lighthouseitsecurity/barabbas/wiki/DL__Win__PS#invoke-restmethod-http-https) | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | **200 MB** |
+| [`Invoke-WebRequest`](https://github.com/lighthouseitsecurity/barabbas/wiki/DL__Win__PS#invoke-webrequest-http-https) | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | **200 MB** |
+| [`Msxml2.ServerXMLHTTP`](https://github.com/lighthouseitsecurity/barabbas/wiki/DL__Win__PS#msxml2serverxmlhttp-http-https) | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | **200 MB** |
+| [`Msxml2.XMLHTTP`](https://github.com/lighthouseitsecurity/barabbas/wiki/DL__Win__PS#msxml2xmlhttp-http-https) | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | **200 MB** |
+| [`Start-BitsTransfer`](https://github.com/lighthouseitsecurity/barabbas/wiki/DL__Win__PS#start-bitstransfer-http-https) | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | **200 MB** |
+| [`System.Net.WebClient.DownloadFile`](https://github.com/lighthouseitsecurity/barabbas/wiki/DL__Win__PS#systemnetwebclientdownloadfile-http-https) | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | **200 MB** |
+| [`System.Net.WebClient.DownloadString`](https://github.com/lighthouseitsecurity/barabbas/wiki/DL__Win__PS#systemnetwebclientdownloadstring-http-https) | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | **200 MB** |
+| [`System.Net.WebRequest`](https://github.com/lighthouseitsecurity/barabbas/wiki/DL__Win__PS#systemnetwebrequest-http-https) | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | **200 MB** |
+| [`System.Xml.XmlDocument`](https://github.com/lighthouseitsecurity/barabbas/wiki/DL__Win__PS#systemxmlxmldocument-http-https) | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | **200 MB** |
+| [`WinHttp.WinHttpRequest.5.1`](https://github.com/lighthouseitsecurity/barabbas/wiki/DL__Win__PS#winhttpwinhttprequest51-http-https) | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | **200 MB** |
 
 **(identify supported options - Windows - file download - PowerShell)**
 
