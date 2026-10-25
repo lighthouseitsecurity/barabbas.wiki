@@ -3,8 +3,8 @@
 **OVERVIEW**:
 | Name | HTTP | HTTPS | Self-Signed X.509 | Max file size |
 | :--- | :---: | :---: | :---: | :--- |
-| [`bitsadmin.exe`](https://github.com/lighthouseitsecurity/barabbas/wiki/UL_-_Win_-_cmd#bitsadminexe-http-https) | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | **200 MB** |
-| [`curl.exe`](https://github.com/lighthouseitsecurity/barabbas/wiki/UL_-_Win_-_cmd#curlexe-http-https) | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | **200 MB** |
+| [`bitsadmin.exe`](https://github.com/lighthouseitsecurity/barabbas/wiki/UL__Win__cmd#bitsadminexe-http-https) | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | **200 MB** |
+| [`curl.exe`](https://github.com/lighthouseitsecurity/barabbas/wiki/UL__Win__cmd#curlexe-http-https) | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | **200 MB** |
 
 **(identify supported options - Windows - file upload - cmd)**
 
