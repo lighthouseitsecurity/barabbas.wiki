@@ -1,11 +1,11 @@
 # File Upload ➔ Windows ➔ Special Cases
 
 **OVERVIEW**:
-  * [`Invoke-RestMethod` - large file upload](https://github.com/lighthouseitsecurity/barabbas/wiki/UL_-_Win_-_Special_Cases#invoke-restmethod---large-file-upload)
-  * [`Invoke-WebRequest` - large file upload](https://github.com/lighthouseitsecurity/barabbas/wiki/UL_-_Win_-_Special_Cases#invoke-webrequest---large-file-upload)
-  * [`System.Net.WebClient.UploadFile` - large file upload](https://github.com/lighthouseitsecurity/barabbas/wiki/UL_-_Win_-_Special_Cases#systemnetwebclientuploadfile---large-file-upload)
-  * [`Invoke-RestMethod` - file upload with CLM](https://github.com/lighthouseitsecurity/barabbas/wiki/UL_-_Win_-_Special_Cases#invoke-restmethod---file-upload-with-clm)
-  * [`Invoke-WebRequest` - file upload with CLM](https://github.com/lighthouseitsecurity/barabbas/wiki/UL_-_Win_-_Special_Cases#invoke-webrequest---file-upload-with-clm)
+  * [`Invoke-RestMethod` - large file upload](https://github.com/lighthouseitsecurity/barabbas/wiki/UL__Win__spec#invoke-restmethod---large-file-upload)
+  * [`Invoke-WebRequest` - large file upload](https://github.com/lighthouseitsecurity/barabbas/wiki/UL__Win__spec#invoke-webrequest---large-file-upload)
+  * [`System.Net.WebClient.UploadFile` - large file upload](https://github.com/lighthouseitsecurity/barabbas/wiki/UL__Win__spec#systemnetwebclientuploadfile---large-file-upload)
+  * [`Invoke-RestMethod` - file upload with CLM](https://github.com/lighthouseitsecurity/barabbas/wiki/UL__Win__spec#invoke-restmethod---file-upload-with-clm)
+  * [`Invoke-WebRequest` - file upload with CLM](https://github.com/lighthouseitsecurity/barabbas/wiki/UL__Win__spec#invoke-webrequest---file-upload-with-clm)
 
 This chapter covers cases where previously documented methods will not work. The following are typical scenarios:
 <ul>
