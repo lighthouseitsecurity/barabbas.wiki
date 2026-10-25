@@ -44,10 +44,10 @@ These countermeasures can be applied <i>at various abstraction layers</i> within
 
 [1] [https://en.wikipedia.org/wiki/Principle_of_least_privilege](https://en.wikipedia.org/wiki/Principle_of_least_privilege)
 
-[2] [https://gtfobins.github.io/](https://gtfobins.github.io/)
+[2] [https://gtfobins.org/](https://gtfobins.org/)
 
 [3] [https://lolbas-project.github.io/](https://lolbas-project.github.io/)
 
 [4] [https://en.wikipedia.org/wiki/Network_segmentation](https://en.wikipedia.org/wiki/Network_segmentation)
 
-[5] [https://en.wikipedia.org/wiki/Whitelisting](https://en.wikipedia.org/wiki/Whitelisting)
+[5] [https://en.wikipedia.org/wiki/Whitelist](https://en.wikipedia.org/wiki/Whitelist)
