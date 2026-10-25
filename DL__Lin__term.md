@@ -20,7 +20,7 @@ tools=("bash" "curl" "lwp-download" "nc" "nc.traditional" "nmap" "openssl" "pip"
 
 ## `bash` (HTTP)
 
-[https://www.gnu.org/software/bash/](https://www.gnu.org/software/bash/)
+[https://linux.die.net/man/1/bash](https://linux.die.net/man/1/bash)
 
 TESTED ON: Kali 2023.2
 
