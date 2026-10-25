@@ -20,7 +20,7 @@
 
 ## Mozilla Firefox (HTTP; HTTPS)
 
-[https://www.mozilla.org/en-US/firefox/new/](https://www.mozilla.org/en-US/firefox/new/)
+[https://www.firefox.com/en-US/](https://www.firefox.com/en-US/)
 
 TESTED ON: Windows 10 (22H2)
 
@@ -166,7 +166,7 @@ TESTED ON: Windows 10 (22H2)
 
 ## Microsoft Edge (HTTP; HTTPS)
 
-[https://www.microsoft.com/en-us/edge](https://www.microsoft.com/en-us/edge)
+[https://explore.microsoft.com/en-us/edge](https://explore.microsoft.com/en-us/edge)
 
 TESTED ON: Windows 10 (22H2)
 
