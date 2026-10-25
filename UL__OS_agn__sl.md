@@ -4,14 +4,14 @@
 **OVERVIEW**:
 | Name | HTTP | HTTPS | Self-Signed X.509 | Max file size |
 | :--- | :---: | :---: | :---: | :--- |
-| [`cpan`](https://github.com/lighthouseitsecurity/barabbas/wiki/UL_-_OSA_-_Scripting_Languages#cpan-http-https) | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | **200 MB** |
-| [`go`](https://github.com/lighthouseitsecurity/barabbas/wiki/UL_-_OSA_-_Scripting_Languages#go-http-https) | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | **200 MB** |
-| [`irb`](https://github.com/lighthouseitsecurity/barabbas/wiki/UL_-_OSA_-_Scripting_Languages#irb-http-https) | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | **200 MB** |
-| [`java` + `javac`](https://github.com/lighthouseitsecurity/barabbas/wiki/UL_-_OSA_-_Scripting_Languages#java--javac-http-https) | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | **200 MB** |
-| [`perl`](https://github.com/lighthouseitsecurity/barabbas/wiki/UL_-_OSA_-_Scripting_Languages#perl-http-https) | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | **200 MB** |
-| [`php`](https://github.com/lighthouseitsecurity/barabbas/wiki/UL_-_OSA_-_Scripting_Languages#php-http-https) | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | **200 MB** |
-| [`python`](https://github.com/lighthouseitsecurity/barabbas/wiki/UL_-_OSA_-_Scripting_Languages#python-http-https) | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | **200 MB** |
-| [`ruby`](https://github.com/lighthouseitsecurity/barabbas/wiki/UL_-_OSA_-_Scripting_Languages#ruby-http-https) | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | **200 MB** |
+| [`cpan`](https://github.com/lighthouseitsecurity/barabbas/wiki/UL__OS_agn__sl#cpan-http-https) | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | **200 MB** |
+| [`go`](https://github.com/lighthouseitsecurity/barabbas/wiki/UL__OS_agn__sl#go-http-https) | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | **200 MB** |
+| [`irb`](https://github.com/lighthouseitsecurity/barabbas/wiki/UL__OS_agn__sl#irb-http-https) | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | **200 MB** |
+| [`java` + `javac`](https://github.com/lighthouseitsecurity/barabbas/wiki/UL__OS_agn__sl#java--javac-http-https) | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | **200 MB** |
+| [`perl`](https://github.com/lighthouseitsecurity/barabbas/wiki/UL__OS_agn__sl#perl-http-https) | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | **200 MB** |
+| [`php`](https://github.com/lighthouseitsecurity/barabbas/wiki/UL__OS_agn__sl#php-http-https) | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | **200 MB** |
+| [`python`](https://github.com/lighthouseitsecurity/barabbas/wiki/UL__OS_agn__sl#python-http-https) | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | **200 MB** |
+| [`ruby`](https://github.com/lighthouseitsecurity/barabbas/wiki/UL__OS_agn__sl#ruby-http-https) | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | **200 MB** |
 
 **NOTE**: for the sake of brevity, documenting each process for Linux OS only
   * process for Windows OS has minor (self-explanatory) differences
