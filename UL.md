@@ -1,9 +1,9 @@
 # File Upload
 
 **OVERVIEW**:
-* [Windows](https://github.com/lighthouseitsecurity/barabbas/wiki/UL_-_Windows_OS#file-upload--windows)
-* [Linux](https://github.com/lighthouseitsecurity/barabbas/wiki/UL_-_Linux_OS#file-upload--linux)
-* [OS Agnostic](https://github.com/lighthouseitsecurity/barabbas/wiki/UL_-_OS_Agnostic#file-upload--os-agnostic)
+* [Windows](https://github.com/lighthouseitsecurity/barabbas/wiki/UL__Win)
+* [Linux](https://github.com/lighthouseitsecurity/barabbas/wiki/UL__Lin)
+* [OS Agnostic](https://github.com/lighthouseitsecurity/barabbas/wiki/UL__OS_agn)
 
 <p align="justify">This chapter documents all clients, tested for file upload (CLIENT ➔ SERVER) via HTTP. These fall partially under <i>Exfiltration</i>, as categorized by MITRE ATT&CK [1].</p>
 
@@ -16,6 +16,6 @@ MD5 checksums of used test files:
 * `97d28265d74c44079eca823879d019de  testfile_10MB`
 * `d3f7cd6ccbc23d56e3b47dbf807b439b  testfile_200MB`
 
-<br>
+## References
 
 [1] [https://attack.mitre.org/tactics/TA0010/](https://attack.mitre.org/tactics/TA0010/)
